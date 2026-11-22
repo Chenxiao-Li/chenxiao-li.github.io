@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Chenxiao Li"
   avatar           : "images/profile.png"
-  bio              : "FullName [at] my [dot] unt [dot] edu"
+  bio              : "[at] my [dot] unt [dot] edu"
   location         : "Denton, TX, US"
   cv               : "/CV.pdf"
   employer         :
