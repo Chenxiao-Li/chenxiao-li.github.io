@@ -198,3 +198,40 @@ html.dark-mode {
     font-size: 1.05em;
     text-align: center;
 }
+
+/* Bottom section: Services + Misc (left), Awards (right) as boxed cards */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.2em;
+    margin-top: 1.5em;
+    align-items: stretch;
+
+    @include breakpoint($medium) { grid-template-columns: 1fr 1fr; }
+}
+
+.info-col {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2em;
+    min-width: 0;
+
+    > .info-box:last-child { flex: 1 1 auto; }   /* columns end level */
+}
+
+.info-box {
+    padding: .2em 1.2em 1em;
+    border: 1px solid $border-color;
+    border-radius: 8px;
+    background: #fafbfc;
+
+    h1 { margin-top: .6em; font-size: 1.25em; }
+    ul { padding-inline-start: 1.2em; }
+    li { margin-bottom: .35em; }
+    h5 { margin-bottom: 0; line-height: 1.7; }
+}
+
+html.dark-mode .info-box {
+    background: $dm-surface;
+    border-color: $dm-border;
+}

@@ -82,10 +82,29 @@ Liang Peng<sup>†</sup>, **Chenxiao Li**<sup>†</sup>,Libo Zhang, Xingping Don
 Liang Peng<sup>†</sup>, **Chenxiao Li**<sup>†</sup>,Shaohua Dong, Bohan Tan, Zhipeng Zhang, and Xingping Dong<sup>\*</sup>  
 🎓 In: ***MICCAI 2026*** | 📄 [Paper](https://papers.miccai.org/miccai-2026/paper/4084_paper.pdf)
 
+<div class="info-grid" markdown="1">
+<div class="info-col" markdown="1">
+<div class="info-box" markdown="1">
+
 # 🤓 Academic Services
 {: #academic-services }
 
 **Reviewer for:** NAACL 2027, ICLR 2027, IAB @ NeurIPS 2026 Workshop, EMNLP 2026
+
+</div>
+<div class="info-box" markdown="1">
+
+# 🎨 Misc
+{: #misc }
+
+Beyond my academic pursuits, I find joy in running🏃, playing badminton🏸, exploring new places🏞️ and experimenting in the kitchen🍳.
+
+##### Links: [LeetCode](https://leetcode.cn/) | [Carl](https://programmercarl.com/) | [Overleaf](https://overleaf.com/) | [OpenReview](https://openreview.net/) | [CCFDDL](https://ccfddl.top/) | [CSRankings](https://csrankings.org/#/index?all&us) | [Gmail](https://mail.google.com/) | [Outlook](https://outlook.cloud.microsoft/) | [myUNT](https://my.unt.edu/) | [UNT System](https://myhr.unt.edu/) | [CANVAS](https://unt.instructure.com/)
+
+</div>
+</div>
+<div class="info-col" markdown="1">
+<div class="info-box" markdown="1">
 
 # 🏅 Selected Awards
 {: #selected-awards }
@@ -98,9 +117,6 @@ Liang Peng<sup>†</sup>, **Chenxiao Li**<sup>†</sup>,Shaohua Dong, Bohan Tan,
 - Huawei Scholarship, Huawei Technologies Co., Ltd, 2023
 - Future Technology-Taihu Scholarship, NEU & Wuxi Science and Technology Bureau, 2023
 
-# 🎨 Misc
-{: #misc }
-
-Beyond my academic pursuits, I find joy in running🏃, playing badminton🏸, exploring new places🏞️ and experimenting in the kitchen🍳.
-
-##### Links: [LeetCode](https://leetcode.cn/) | [Carl](https://programmercarl.com/) | [Overleaf](https://overleaf.com/) | [OpenReview](https://openreview.net/) | [CCFDDL](https://ccfddl.top/) | [CSRankings](https://csrankings.org/#/index?all&us) | [Gmail](https://mail.google.com/) | [Outlook](https://outlook.cloud.microsoft/) | [myUNT](https://my.unt.edu/) | [UNT System](https://myhr.unt.edu/) | [CANVAS](https://unt.instructure.com/)
+</div>
+</div>
+</div>
