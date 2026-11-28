@@ -69,7 +69,7 @@ Beyond my academic pursuits, I find joy in running🏃, playing badminton🏸, e
 
 # 🔗 Links
 
-[LeetCode](https://leetcode.cn/)&nbsp;| [Carl](https://programmercarl.com/)&nbsp;| [Overleaf](https://overleaf.com/)&nbsp;| [OpenReview](https://openreview.net/)&nbsp;| [CCFDDL](https://ccfddl.top/)&nbsp;| [CSRankings](https://csrankings.org/#/index?all&us)&nbsp;| [Gmail](https://mail.google.com/)&nbsp;| [Outlook](https://outlook.cloud.microsoft/)&nbsp;| [myUNT](https://my.unt.edu/)&nbsp;| [UNT System](https://myhr.unt.edu/)&nbsp;| [CANVAS](https://unt.instructure.com/)
+[LeetCode](https://leetcode.cn/)&nbsp;\| [Carl](https://programmercarl.com/)&nbsp;\| [Overleaf](https://overleaf.com/)&nbsp;\| [OpenReview](https://openreview.net/)&nbsp;\| [CCFDDL](https://ccfddl.top/)&nbsp;\| [CSRankings](https://csrankings.org/#/index?all&us)&nbsp;\| [Gmail](https://mail.google.com/)&nbsp;\| [Outlook](https://outlook.cloud.microsoft/)&nbsp;\| [myUNT](https://my.unt.edu/)&nbsp;\| [UNT System](https://myhr.unt.edu/)&nbsp;\| [CANVAS](https://unt.instructure.com/)
 
 </div>
 
