@@ -13,19 +13,19 @@ author_profile: true
 ## Multimodal Retrieval & Ranking
 
 **Knowing When to Trust Images: Reliability-Aware Multi-modal Entity Alignment**  
-**Chenxiao Li**, Yunhe Feng, Dongfang Liu, Dong Nie, Yan Huang, and Heng Fan<sup>\*</sup>  
+<span class="me">Chenxiao Li</span>, Yunhe Feng, Dongfang Liu, Dong Nie, Yan Huang, and Heng Fan<sup>\*</sup>  
 🎓 In: ***arXiv*** \| 📄 [Paper](https://arxiv.org/pdf/2609.23267)
 
 **Breaking the Noise Barrier: LLM-Guided Semantic Filtering and Enhancement for Multi-modal Entity Alignment**  
-Chenglong Lu<sup>†</sup>, **Chenxiao Li**<sup>†</sup>, Jingwei Cheng<sup>\*</sup>, Yongquan Ji, Guoqing Chen, and Fu Zhang  
+Chenglong Lu<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>, Jingwei Cheng<sup>\*</sup>, Yongquan Ji, Guoqing Chen, and Fu Zhang  
 🎓 In: ***EMNLP 2025 Main*** \| 📄 [Paper](https://aclanthology.org/2025.emnlp-main.1684.pdf)
 
 **Probing Relative Interaction and Dynamic Calibration in Multi-modal Entity Alignment**  
-**Chenxiao Li**, Jingwei Cheng<sup>\*</sup>, Qiang Tong, Fu Zhang, and Cairui Wang  
+<span class="me">Chenxiao Li</span>, Jingwei Cheng<sup>\*</sup>, Qiang Tong, Fu Zhang, and Cairui Wang  
 🎓 In: ***ACL 2025 Main*** \| 📄 [Paper](https://aclanthology.org/2025.acl-long.1384.pdf)
 
 **Exploring the Impacts of Feature Fusion Strategy in Multi-modal Entity Alignment**  
-**Chenxiao Li**, Jingwei Cheng<sup>\*</sup>, Qiang Tong, and Fu Zhang  
+<span class="me">Chenxiao Li</span>, Jingwei Cheng<sup>\*</sup>, Qiang Tong, and Fu Zhang  
 🎓 In: ***COLING 2025*** \| 📄 [Paper](https://aclanthology.org/2025.coling-main.522.pdf)
 
 </div>
@@ -34,7 +34,7 @@ Chenglong Lu<sup>†</sup>, **Chenxiao Li**<sup>†</sup>, Jingwei Cheng<sup>\*<
 ## Visual Tracking
 
 **LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking**  
-Liang Peng<sup>†</sup>, **Chenxiao Li**<sup>†</sup>,Libo Zhang, Xingping Dong<sup>\*</sup>, and Heng Fan<sup>\*</sup>  
+Liang Peng<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>,Libo Zhang, Xingping Dong<sup>\*</sup>, and Heng Fan<sup>\*</sup>  
 🎓 In: ***arXiv*** \| 📄 [Paper](https://arxiv.org/pdf/2609.33306v1)
 
 </div>
@@ -43,7 +43,7 @@ Liang Peng<sup>†</sup>, **Chenxiao Li**<sup>†</sup>,Libo Zhang, Xingping Don
 ## Medical Imaging AI
 
 **PCRP: Progressive Coarse-to-Fine Refinement for Pathology Grounding**  
-Liang Peng<sup>†</sup>, **Chenxiao Li**<sup>†</sup>,Shaohua Dong, Bohan Tan, Zhipeng Zhang, and Xingping Dong<sup>\*</sup>  
+Liang Peng<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>,Shaohua Dong, Bohan Tan, Zhipeng Zhang, and Xingping Dong<sup>\*</sup>  
 🎓 In: ***MICCAI 2026*** \| 📄 [Paper](https://papers.miccai.org/miccai-2026/paper/4084_paper.pdf)
 
 </div>

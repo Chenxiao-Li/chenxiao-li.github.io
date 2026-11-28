@@ -417,3 +417,16 @@ html.dark-mode {
     .sidebar-links__list a, .sidebar-links__list i { color: $dm-muted; }
     .sidebar-links__list a:hover { color: $dm-link; }
 }
+
+/* Sidebar links list: no left indent, align icons with the profile list */
+.sidebar .sidebar-links__list { padding-left: 0; padding-inline-start: 0; margin-left: 0; }
+
+/* Highlight my name in author lists */
+.me {
+    padding: .05em .35em;
+    border-radius: 4px;
+    background: rgba($link-color, .13);
+    font-weight: 700;
+    white-space: nowrap;
+}
+html.dark-mode .me { background: rgba($dm-link, .2); color: #f1e9ff; }
