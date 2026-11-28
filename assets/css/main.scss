@@ -188,8 +188,13 @@ html.dark-mode {
 
     .paper-box .paper-box-image img { box-shadow: 3px 3px 6px #000; }
 
-    /* sidebar icons that are hard-coded black / near-black */
-    .author__urls .fa-map-marker,
-    .author__urls .fa-github { color: $dm-text !important; }
+    .author__urls i { color: $dm-muted !important; }
     img[src*="shields.io"] { filter: none; }
+}
+
+/* Sidebar icons: one monochrome style instead of mixed brand colors */
+.author__urls i {
+    color: mix(#000, $gray, 20%) !important;
+    font-size: 1.05em;
+    text-align: center;
 }
