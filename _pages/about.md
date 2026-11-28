@@ -57,12 +57,19 @@ My research focuses on multimodal understanding and reasoning in complex visual 
 **Reviewer for:** NAACL 2027, ICLR 2027, IAB @ NeurIPS 2026 Workshop, EMNLP 2026
 
 </div>
-<div class="info-box" markdown="1">
+<div class="info-box misc-box" markdown="1">
 
 # 🎨 Misc
 {: #misc }
 
-Beyond my academic pursuits, I find joy in running🏃, playing badminton🏸, exploring new places🏞️ and experimenting in the kitchen🍳.
+Beyond my academic pursuits, I find joy in:
+
+<div class="hobby-grid">
+  <div class="hobby"><span class="hobby-ico">🏃</span><span>Running</span></div>
+  <div class="hobby"><span class="hobby-ico">🏸</span><span>Badminton</span></div>
+  <div class="hobby"><span class="hobby-ico">🏞️</span><span>Exploring new places</span></div>
+  <div class="hobby"><span class="hobby-ico">🍳</span><span>Experimenting in the kitchen</span></div>
+</div>
 
 </div>
 </div>
