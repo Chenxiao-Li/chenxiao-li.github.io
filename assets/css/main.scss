@@ -258,14 +258,10 @@ html.dark-mode .info-box {
 
 
 /* Purple accents: softer underlines, contact line, box rules */
-.page__content a {
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 3px;
-    text-decoration-color: rgba($link-color, .35);
-
-    &:hover { text-decoration-color: currentColor; }
-}
+/* Links: no underline anywhere */
+a,
+.page__content a,
+.page__content a:hover { text-decoration: none; }
 
 .contact-line {
     font-weight: bold;
@@ -278,8 +274,6 @@ html.dark-mode .info-box {
 }
 
 html.dark-mode {
-    .page__content a { text-decoration-color: rgba($dm-link, .4); }
-    .page__content a:hover { text-decoration-color: currentColor; }
     .contact-line { color: $dm-link; }
     .info-box h1 { border-bottom-color: $dm-border; }
 }
