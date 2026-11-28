@@ -338,3 +338,22 @@ html.dark-mode {
 
 /* Links box under Misc */
 .links-box p { line-height: 1.8; margin-bottom: 0; }
+
+/* Publications page */
+.pub-note {
+    margin: .2em 0 0;
+    font-size: .8em;
+    color: mix(#fff, $gray, 10%);
+}
+html.dark-mode .pub-note { color: $dm-muted; }
+
+.pub-box {
+    h2 {
+        margin-top: .6em;
+        padding-bottom: .4em;
+        font-size: 1.15em;
+        border-bottom: 1px solid #e9e0f5;
+    }
+    p { margin-bottom: .9em; }
+}
+html.dark-mode .pub-box h2 { border-bottom-color: $dm-border; }
