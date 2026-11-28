@@ -139,8 +139,8 @@ $dm-surface: #25212d;
 $dm-text:    #dcd8e3;
 $dm-muted:   #aba4b7;
 $dm-border:  #3d3549;
-$dm-link:    #9900cc;
-$dm-link-hv: #b84de0;
+$dm-link:    #c084fc;
+$dm-link-hv: #ddb8ff;
 
 html.dark-mode {
     color-scheme: dark;
@@ -255,3 +255,31 @@ html.dark-mode .info-box {
 
 /* Nav has only Homepage + Publications: keep Homepage visible on phones too */
 .masthead__menu-home-item { display: block !important; }
+
+
+/* Purple accents: softer underlines, contact line, box rules */
+.page__content a {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    text-decoration-color: rgba($link-color, .35);
+
+    &:hover { text-decoration-color: currentColor; }
+}
+
+.contact-line {
+    font-weight: bold;
+    color: $link-color;
+}
+
+.info-box {
+    border-color: #e9e0f5;
+    h1 { border-bottom-color: #e9e0f5; }
+}
+
+html.dark-mode {
+    .page__content a { text-decoration-color: rgba($dm-link, .4); }
+    .page__content a:hover { text-decoration-color: currentColor; }
+    .contact-line { color: $dm-link; }
+    .info-box h1 { border-bottom-color: $dm-border; }
+}
