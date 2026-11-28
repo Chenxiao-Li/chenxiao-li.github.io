@@ -8,8 +8,6 @@ author_profile: true
 <p class="pub-note"><sup>†</sup>Equal contribution, <sup>*</sup>Corresponding author</p>
 <span class='anchor' id='publications'></span>
 
-<div class="info-grid" markdown="1">
-<div class="info-col" markdown="1">
 <div class="info-box pub-box" markdown="1">
 
 ## Multimodal Retrieval & Ranking
@@ -31,8 +29,6 @@ Chenglong Lu<sup>†</sup>, **Chenxiao Li**<sup>†</sup>, Jingwei Cheng<sup>\*<
 🎓 In: ***COLING 2025*** \| 📄 [Paper](https://aclanthology.org/2025.coling-main.522.pdf)
 
 </div>
-</div>
-<div class="info-col" markdown="1">
 <div class="info-box pub-box" markdown="1">
 
 ## Visual Tracking
@@ -50,6 +46,4 @@ Liang Peng<sup>†</sup>, **Chenxiao Li**<sup>†</sup>,Libo Zhang, Xingping Don
 Liang Peng<sup>†</sup>, **Chenxiao Li**<sup>†</sup>,Shaohua Dong, Bohan Tan, Zhipeng Zhang, and Xingping Dong<sup>\*</sup>  
 🎓 In: ***MICCAI 2026*** \| 📄 [Paper](https://papers.miccai.org/miccai-2026/paper/4084_paper.pdf)
 
-</div>
-</div>
 </div>
