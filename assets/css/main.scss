@@ -235,3 +235,9 @@ html.dark-mode .info-box {
     background: $dm-surface;
     border-color: $dm-border;
 }
+
+/* Links line under the boxes */
+.page-links {
+    margin-top: 1.5em;
+    line-height: 1.7;
+}
