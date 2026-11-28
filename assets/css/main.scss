@@ -393,17 +393,27 @@ html:not(.dark-mode) body {
         border-bottom: 1px solid #e4dccd;
     }
     &__list {
-        display: flex;
-        flex-wrap: wrap;
-        gap: .25em .9em;
         margin: 0;
         padding: 0;
+        padding-inline-start: 0;
         list-style: none;
-        font-size: .85em;
+
+        li { white-space: nowrap; }
+        a {
+            display: block;
+            margin-bottom: 5px;
+            padding: 2px 5px 2px 0;
+            color: inherit;
+            font-size: $type-size-5;   /* same as the profile links above */
+        }
+        a:hover { color: $link-color; }
+        i { color: mix(#000, $gray, 20%); font-size: 1.05em; text-align: center; }
     }
 }
 
 html.dark-mode {
     .sidebar .profile_box { background: $dm-surface; border-color: $dm-border; box-shadow: none; }
     .sidebar-links__title { border-bottom-color: $dm-border; }
+    .sidebar-links__list a, .sidebar-links__list i { color: $dm-muted; }
+    .sidebar-links__list a:hover { color: $dm-link; }
 }

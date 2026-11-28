@@ -5,7 +5,7 @@
   <div class="info-box sidebar-links">
     <h3 class="sidebar-links__title">🔗 Links</h3>
     <ul class="sidebar-links__list">
-      {% for l in site.data.links %}<li><a href="{{ l.url }}">{{ l.title }}</a></li>{% endfor %}
+      {% for l in site.data.links %}<li><a href="{{ l.url }}"><i class="fas fa-fw fa-{{ l.icon }}" aria-hidden="true"></i> {{ l.title }}</a></li>{% endfor %}
     </ul>
   </div>
   {% endif %}
