@@ -430,3 +430,10 @@ html.dark-mode {
     white-space: nowrap;
 }
 html.dark-mode .me { background: rgba($dm-link, .2); color: #f1e9ff; }
+
+/* Sidebar text never spills outside its cards */
+.sidebar .profile_box,
+.sidebar-links { overflow: hidden; }
+.sidebar .author__urls li,
+.sidebar-links__list li { white-space: normal; overflow-wrap: anywhere; }
+.sidebar .author__bio { overflow-wrap: anywhere; }
