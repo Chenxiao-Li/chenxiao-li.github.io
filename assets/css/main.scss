@@ -134,13 +134,13 @@ h1:before, .anchor:before {
     &:hover { color: $masthead-link-color-hover; background: rgba(#000, .06); }
 }
 
-$dm-bg:      #18191b;
-$dm-surface: #232528;
-$dm-text:    #d4d6d9;
-$dm-muted:   #a3a8ae;
-$dm-border:  #3a3d42;
-$dm-link:    #8ab4f8;
-$dm-link-hv: #b3cdfb;
+$dm-bg:      #1a1820;
+$dm-surface: #25212d;
+$dm-text:    #dcd8e3;
+$dm-muted:   #aba4b7;
+$dm-border:  #3d3549;
+$dm-link:    #c6aef5;
+$dm-link-hv: #ddd0ff;
 
 html.dark-mode {
     color-scheme: dark;
@@ -169,7 +169,7 @@ html.dark-mode {
     .author__urls a,
     .author__bio { color: $dm-muted; }
     .greedy-nav a:hover,
-    .theme-toggle:hover { color: #fff; }
+    .theme-toggle:hover { color: $dm-link; }
     .theme-toggle:hover { background: rgba(#fff, .08); }
 
     .greedy-nav .hidden-links,
@@ -221,9 +221,9 @@ html.dark-mode {
 
 .info-box {
     padding: .2em 1.2em 1em;
-    border: 1px solid $border-color;
+    border: 1px solid #ece4f6;
     border-radius: 8px;
-    background: #fafbfc;
+    background: #faf7fd;
 
     h1 { margin-top: .6em; font-size: 1.25em; }
     ul { padding-inline-start: 1.2em; }
