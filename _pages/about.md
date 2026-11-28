@@ -15,15 +15,20 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<span class='anchor' id='about-me'></span>
+<div class="info-box about-box" markdown="1">
 
-👋Hi there! I am currently a first-year PhD student advised by [Prof. Dr. Heng Fan](https://hengfan2010.github.io/) and co-advised by [Prof. Dr. Yunhe Feng](https://yunhefeng.me/) in the [Department of Computer Science and Engineering](https://engineering.unt.edu/cse/) at the [University of North Texas](https://www.unt.edu/index.html) (UNT), Denton, TX. 
+# 👋 About Me
+{: #about-me }
+
+Hi there! I am currently a first-year PhD student advised by [Prof. Dr. Heng Fan](https://hengfan2010.github.io/) and co-advised by [Prof. Dr. Yunhe Feng](https://yunhefeng.me/) in the [Department of Computer Science and Engineering](https://engineering.unt.edu/cse/) at the [University of North Texas](https://www.unt.edu/index.html) (UNT), Denton, TX. 
 
 Prior to this, I was a member of [IDKE](http://faculty.neu.edu.cn/zhangfu/zh_CN/more/133536/jsjjgd/) Lab and received my master's degree from [Northeastern University (CN)](https://www.neu.edu.cn/) in 2025, under the supervision of [Prof. Dr. Jingwei Cheng](https://scholar.google.com/citations?user=GrE0Q8gAAAAJ&hl=en), [Prof. Dr. Fu Zhang](https://scholar.google.com/citations?user=nYnHOqoAAAAJ), and [Prof. Dr. Qiang Tong](http://faculty.neu.edu.cn/tongq/zh_CN/index.htm). My three years there were filled with systematic research training and wonderful memories, which became one of the key reasons I aspired to become a researcher.
 
 My research focuses on multimodal understanding and reasoning in complex visual scenarios, with the goal of advancing vision–language models toward more generalizable, reliable, and sophisticated multimodal intelligence. Building on this foundation, I aim to explore real-world applications in embodied AI and medical AI, ultimately enabling more natural, intelligent, and trustworthy human–AI interactions.
 
 <!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total google scholar citations 260000+ (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=C6zKhQwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
+
+</div>
 
 <div class="info-box ongoing-box">
   <div class="ongoing-head">

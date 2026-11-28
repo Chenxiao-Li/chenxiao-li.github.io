@@ -108,6 +108,8 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
+$box-gap: 1.1rem;   /* one spacing for every card, left and right */
+
 /* ==========================================================================
    THEME TOGGLE + DARK MODE
    ========================================================================== */
@@ -203,8 +205,8 @@ html.dark-mode {
 .info-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 1.2em;
-    margin-top: 1.5em;
+    gap: $box-gap;
+    margin-top: $box-gap;
     align-items: stretch;
 
     @include breakpoint($medium) { grid-template-columns: 1fr 1fr; }
@@ -213,7 +215,7 @@ html.dark-mode {
 .info-col {
     display: flex;
     flex-direction: column;
-    gap: 1.2em;
+    gap: $box-gap;
     min-width: 0;
 
     > .info-box { flex: 1 1 auto; }   /* share spare height so columns end level */
@@ -239,7 +241,7 @@ html.dark-mode .info-box {
 
 
 /* News: boxed, scrollable window */
-.news-box { margin-top: 1.5em; }
+.news-box { margin-top: $box-gap; }
 .news-scroll {
     max-height: 9.5em;          /* ~4 items visible, scroll for the rest */
     overflow-y: auto;
@@ -275,7 +277,7 @@ html.dark-mode {
 }
 
 /* Ongoing box: pulsing "live" dot + spinning update icon */
-.ongoing-box { margin-top: 1em; padding-top: .8em; }
+.ongoing-box { margin-top: $box-gap; padding-top: .8em; }
 
 .ongoing-head {
     display: flex;
@@ -346,7 +348,7 @@ html.dark-mode {
 html.dark-mode .pub-note { color: $dm-muted; }
 
 .pub-box {
-    margin-top: 1.2em;
+    margin-top: $box-gap;
 
     h2 {
         margin-top: .6em;
@@ -383,7 +385,7 @@ html:not(.dark-mode) body {
 }
 
 .sidebar-links {
-    margin-top: 1em;
+    margin-top: $box-gap;
     padding: .8em 1.1em 1em;
 
     &__title {
@@ -437,3 +439,19 @@ html.dark-mode .me { background: rgba($dm-link, .2); color: #f1e9ff; }
 .sidebar .author__urls li,
 .sidebar-links__list li { white-space: normal; overflow-wrap: anywhere; }
 .sidebar .author__bio { overflow-wrap: anywhere; }
+
+/* About Me card is the first card: its top lines up with the profile card */
+.about-box { margin-top: 0; }
+.about-box p:last-of-type { margin-bottom: 0; }
+
+/* Profile card: avatar, name and e-mail centred (desktop column layout) */
+@include breakpoint($large) {
+    .sidebar .profile_box {
+        .author__avatar { text-align: center; }
+        .author__avatar img { display: inline-block; max-width: 160px; }
+        .author__content { text-align: center; }
+    }
+}
+
+/* Sidebar sticks where the content starts, so the first cards line up */
+.sidebar.sticky { @include breakpoint($large) { top: 69px; } }
