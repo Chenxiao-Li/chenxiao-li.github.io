@@ -221,10 +221,10 @@ html.dark-mode {
 
 .info-box {
     padding: .2em 1.2em 1em;
-    border: 1px solid #e6ddf2;
+    border: 1px solid #e4dccd;
     border-radius: 8px;
-    box-shadow: 0 1px 3px rgba(74, 44, 120, .05);
-    background: #fdfcff;
+    box-shadow: 0 1px 2px rgba(80, 60, 30, .06), 0 2px 8px rgba(80, 60, 30, .04);
+    background: #faf7f0;
 
     h1 { margin-top: .6em; font-size: 1.25em; }
     ul { padding-inline-start: 1.2em; }
@@ -265,8 +265,8 @@ a,
 }
 
 .info-box {
-    border-color: #e9e0f5;
-    h1 { border-bottom-color: #e9e0f5; }
+    border-color: #e4dccd;
+    h1 { border-bottom-color: #e4dccd; }
 }
 
 html.dark-mode {
@@ -285,7 +285,7 @@ html.dark-mode {
     gap: .4em 1em;
     padding-bottom: .5em;
     margin-bottom: .6em;
-    border-bottom: 1px solid #e9e0f5;
+    border-bottom: 1px solid #e4dccd;
 }
 
 .ongoing-title {
@@ -353,7 +353,7 @@ html.dark-mode .pub-note { color: $dm-muted; }
         margin-top: .6em;
         padding-bottom: .4em;
         font-size: 1.15em;
-        border-bottom: 1px solid #e9e0f5;
+        border-bottom: 1px solid #e4dccd;
     }
     p { margin-bottom: .9em; }
 }
@@ -363,8 +363,13 @@ html.dark-mode .pub-box h2 { border-bottom-color: $dm-border; }
 /* Light theme surface: lavender-tinted paper instead of pure white */
 .masthead { background-color: $background-color; }
 .author__urls,
-.greedy-nav .hidden-links { background: #fdfcff; }
+.greedy-nav .hidden-links { background: #faf7f0; }
 .author__urls { @include breakpoint($large) { background: transparent; } }
 .author__urls:after,
-.greedy-nav .hidden-links:after { border-color: #fdfcff transparent; }
+.greedy-nav .hidden-links:after { border-color: #faf7f0 transparent; }
 html.dark-mode .info-box { box-shadow: none; }
+
+/* Paper grain: very faint noise over the cream background (light mode only) */
+html:not(.dark-mode) body {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.28 0 0 0 0 0.18 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
