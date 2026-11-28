@@ -252,3 +252,6 @@ html.dark-mode .info-box {
 
     ul { margin-top: 0; margin-bottom: 0; }
 }
+
+/* Nav has only Homepage + Publications: keep Homepage visible on phones too */
+.masthead__menu-home-item { display: block !important; }

@@ -1,20 +1,4 @@
-# main links links
+# main links (the "Homepage" item is hard-coded in _includes/masthead.html)
 main:
-  - title: "About Me"
-    url: "/#about-me"
-
-  - title: "News"
-    url: "/#-news"
-
   - title: "Publications"
     url: "/publications/"
-
-  - title: "Academic Services"
-    url: "/#academic-services"
-
-  - title: "Selected Awards"
-    url: "/#selected-awards"
-
-  - title: "Misc"
-    url: "/#misc"
-    
