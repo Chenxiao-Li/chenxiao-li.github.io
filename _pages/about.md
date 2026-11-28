@@ -65,13 +65,6 @@ My research focuses on multimodal understanding and reasoning in complex visual 
 Beyond my academic pursuits, I find joy in running🏃, playing badminton🏸, exploring new places🏞️ and experimenting in the kitchen🍳.
 
 </div>
-<div class="info-box links-box" markdown="1">
-
-# 🔗 Links
-
-[LeetCode](https://leetcode.cn/)&nbsp;\| [Carl](https://programmercarl.com/)&nbsp;\| [Overleaf](https://overleaf.com/)&nbsp;\| [OpenReview](https://openreview.net/)&nbsp;\| [CCFDDL](https://ccfddl.top/)&nbsp;\| [CSRankings](https://csrankings.org/#/index?all&us)&nbsp;\| [Gmail](https://mail.google.com/)&nbsp;\| [Outlook](https://outlook.cloud.microsoft/)&nbsp;\| [myUNT](https://my.unt.edu/)&nbsp;\| [UNT System](https://myhr.unt.edu/)&nbsp;\| [CANVAS](https://unt.instructure.com/)
-
-</div>
 
 </div>
 <div class="info-col" markdown="1">
