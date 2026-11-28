@@ -241,3 +241,14 @@ html.dark-mode .info-box {
     margin-top: 1.5em;
     line-height: 1.7;
 }
+
+/* News: boxed, scrollable window */
+.news-box { margin-top: 1.5em; }
+.news-scroll {
+    max-height: 9.5em;          /* ~4 items visible, scroll for the rest */
+    overflow-y: auto;
+    padding-right: .5em;
+    overscroll-behavior: contain;
+
+    ul { margin-top: 0; margin-bottom: 0; }
+}

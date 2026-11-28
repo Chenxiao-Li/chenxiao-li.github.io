@@ -30,10 +30,55 @@ My research focuses on multimodal understanding and reasoning in complex visual 
 </span>
 
 
+<div class="info-box news-box" markdown="1">
+
 # 🔥 News
+
+<div class="news-scroll" markdown="1">
+
 - *Jun. 2026*: &nbsp;🎉🎉 One paper is accepted at MICCAI 2026!
 - *Jun. 2026*: &nbsp;🚀🚀 Starting my PhD Journey.	
-- *Sep. 2025*: &nbsp;⚙️⚙️ My academic homepage has been launched. 
+- *Sep. 2025*: &nbsp;⚙️⚙️ My academic homepage has been launched.
+
+</div>
+</div>
+
+<div class="info-grid" markdown="1">
+<div class="info-col" markdown="1">
+<div class="info-box" markdown="1">
+
+# 🤓 Academic Services
+{: #academic-services }
+
+**Reviewer for:** NAACL 2027, ICLR 2027, IAB @ NeurIPS 2026 Workshop, EMNLP 2026
+
+</div>
+<div class="info-box" markdown="1">
+
+# 🎨 Misc
+{: #misc }
+
+Beyond my academic pursuits, I find joy in running🏃, playing badminton🏸, exploring new places🏞️ and experimenting in the kitchen🍳.
+
+</div>
+</div>
+<div class="info-col" markdown="1">
+<div class="info-box" markdown="1">
+
+# 🏅 Selected Awards
+{: #selected-awards }
+
+- Outstanding Graduate of Liaoning Province, Department of Education of Liaoning Province, 2022, 2025
+- First-Class Academic Scholarship (Ranked 1st), NEU, 2022, 2023, 2024
+- National Scholarship (Graduate), Ministry of Education, 2024
+- Class Leader of the Outstanding Graduate Class, NEU, 2023, 2024
+- Outstanding Graduate Student, NEU, 2023, 2024
+- Huawei Scholarship, Huawei Technologies Co., Ltd, 2023
+- Future Technology-Taihu Scholarship, NEU & Wuxi Science and Technology Bureau, 2023
+
+</div>
+</div>
+</div>
 
 # 📝 Publications (<sup>†</sup>Equal contribution, <sup>*</sup>Corresponding author)
 {: #publications }
@@ -81,43 +126,6 @@ Liang Peng<sup>†</sup>, **Chenxiao Li**<sup>†</sup>,Libo Zhang, Xingping Don
 **PCRP: Progressive Coarse-to-Fine Refinement for Pathology Grounding**  
 Liang Peng<sup>†</sup>, **Chenxiao Li**<sup>†</sup>,Shaohua Dong, Bohan Tan, Zhipeng Zhang, and Xingping Dong<sup>\*</sup>  
 🎓 In: ***MICCAI 2026*** | 📄 [Paper](https://papers.miccai.org/miccai-2026/paper/4084_paper.pdf)
-
-<div class="info-grid" markdown="1">
-<div class="info-col" markdown="1">
-<div class="info-box" markdown="1">
-
-# 🤓 Academic Services
-{: #academic-services }
-
-**Reviewer for:** NAACL 2027, ICLR 2027, IAB @ NeurIPS 2026 Workshop, EMNLP 2026
-
-</div>
-<div class="info-box" markdown="1">
-
-# 🎨 Misc
-{: #misc }
-
-Beyond my academic pursuits, I find joy in running🏃, playing badminton🏸, exploring new places🏞️ and experimenting in the kitchen🍳.
-
-</div>
-</div>
-<div class="info-col" markdown="1">
-<div class="info-box" markdown="1">
-
-# 🏅 Selected Awards
-{: #selected-awards }
-
-- Outstanding Graduate of Liaoning Province, Department of Education of Liaoning Province, 2022, 2025
-- First-Class Academic Scholarship (Ranked 1st), NEU, 2022, 2023, 2024
-- National Scholarship (Graduate), Ministry of Education, 2024
-- Class Leader of the Outstanding Graduate Class, NEU, 2023, 2024
-- Outstanding Graduate Student, NEU, 2023, 2024
-- Huawei Scholarship, Huawei Technologies Co., Ltd, 2023
-- Future Technology-Taihu Scholarship, NEU & Wuxi Science and Technology Bureau, 2023
-
-</div>
-</div>
-</div>
 
 ##### Links: [LeetCode](https://leetcode.cn/) | [Carl](https://programmercarl.com/) | [Overleaf](https://overleaf.com/) | [OpenReview](https://openreview.net/) | [CCFDDL](https://ccfddl.top/) | [CSRankings](https://csrankings.org/#/index?all&us) | [Gmail](https://mail.google.com/) | [Outlook](https://outlook.cloud.microsoft/) | [myUNT](https://my.unt.edu/) | [UNT System](https://myhr.unt.edu/) | [CANVAS](https://unt.instructure.com/)
 {: .page-links }
