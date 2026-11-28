@@ -187,5 +187,9 @@ html.dark-mode {
     blockquote { border-left-color: $dm-border; }
 
     .paper-box .paper-box-image img { box-shadow: 3px 3px 6px #000; }
+
+    /* sidebar icons that are hard-coded black / near-black */
+    .author__urls .fa-map-marker,
+    .author__urls .fa-github { color: $dm-text !important; }
     img[src*="shields.io"] { filter: none; }
 }
