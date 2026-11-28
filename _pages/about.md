@@ -74,7 +74,6 @@ Beyond my academic pursuits, I find joy in running🏃, playing badminton🏸, e
 </div>
 
 </div>
-</div>
 <div class="info-col" markdown="1">
 <div class="info-box" markdown="1">
 
