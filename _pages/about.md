@@ -57,18 +57,20 @@ My research focuses on multimodal understanding and reasoning in complex visual 
 **Reviewer for:** NAACL 2027, ICLR 2027, IAB @ NeurIPS 2026 Workshop, EMNLP 2026
 
 </div>
-<div class="info-box misc-box" markdown="1">
+<div class="info-box" markdown="1">
 
 # 🎨 Misc
 {: #misc }
 
-Beyond my academic pursuits, I find joy in:
+Beyond my academic pursuits, I find joy in running🏃, playing badminton🏸, exploring new places🏞️ and experimenting in the kitchen🍳.
 
-<div class="hobby-grid">
-  <div class="hobby"><span class="hobby-ico">🏃</span><span>Running</span></div>
-  <div class="hobby"><span class="hobby-ico">🏸</span><span>Badminton</span></div>
-  <div class="hobby"><span class="hobby-ico">🏞️</span><span>Exploring new places</span></div>
-  <div class="hobby"><span class="hobby-ico">🍳</span><span>Experimenting in the kitchen</span></div>
+</div>
+<div class="info-box links-box" markdown="1">
+
+# 🔗 Links
+
+[LeetCode](https://leetcode.cn/)&nbsp;| [Carl](https://programmercarl.com/)&nbsp;| [Overleaf](https://overleaf.com/)&nbsp;| [OpenReview](https://openreview.net/)&nbsp;| [CCFDDL](https://ccfddl.top/)&nbsp;| [CSRankings](https://csrankings.org/#/index?all&us)&nbsp;| [Gmail](https://mail.google.com/)&nbsp;| [Outlook](https://outlook.cloud.microsoft/)&nbsp;| [myUNT](https://my.unt.edu/)&nbsp;| [UNT System](https://myhr.unt.edu/)&nbsp;| [CANVAS](https://unt.instructure.com/)
+
 </div>
 
 </div>
@@ -90,6 +92,3 @@ Beyond my academic pursuits, I find joy in:
 </div>
 </div>
 </div>
-
-##### Links: [LeetCode](https://leetcode.cn/) | [Carl](https://programmercarl.com/) | [Overleaf](https://overleaf.com/) | [OpenReview](https://openreview.net/) | [CCFDDL](https://ccfddl.top/) | [CSRankings](https://csrankings.org/#/index?all&us) | [Gmail](https://mail.google.com/) | [Outlook](https://outlook.cloud.microsoft/) | [myUNT](https://my.unt.edu/) | [UNT System](https://myhr.unt.edu/) | [CANVAS](https://unt.instructure.com/)
-{: .page-links }

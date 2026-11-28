@@ -236,11 +236,6 @@ html.dark-mode .info-box {
     border-color: $dm-border;
 }
 
-/* Links line under the boxes */
-.page-links {
-    margin-top: 1.5em;
-    line-height: 1.7;
-}
 
 /* News: boxed, scrollable window */
 .news-box { margin-top: 1.5em; }
@@ -341,43 +336,5 @@ html.dark-mode {
     .live-dot, .live-dot::after { background: $dm-link; }
 }
 
-/* Misc: hobby tiles fill the stretched box */
-.misc-box {
-    display: flex;
-    flex-direction: column;
-
-    > p { margin-bottom: .7em; }
-}
-
-.hobby-grid {
-    flex: 1 1 auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-auto-rows: 1fr;
-    gap: .7em;
-}
-
-.hobby {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: .3em;
-    padding: .7em .5em;
-    border: 1px solid #e9e0f5;
-    border-radius: 8px;
-    background: #fff;
-    font-size: .9em;
-    text-align: center;
-    transition: transform .15s ease, border-color .15s ease;
-
-    &:hover { transform: translateY(-2px); border-color: $link-color; }
-}
-
-.hobby-ico { font-size: 1.6em; line-height: 1; }
-
-html.dark-mode .hobby {
-    background: $dm-bg;
-    border-color: $dm-border;
-    &:hover { border-color: $dm-link; }
-}
+/* Links box under Misc */
+.links-box p { line-height: 1.8; margin-bottom: 0; }
