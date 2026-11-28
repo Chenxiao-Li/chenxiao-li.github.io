@@ -107,3 +107,85 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+/* ==========================================================================
+   THEME TOGGLE + DARK MODE
+   ========================================================================== */
+
+.masthead__menu {
+    display: flex;
+    align-items: center;
+
+    #site-nav { flex: 1 1 auto; }
+}
+
+.theme-toggle {
+    flex: 0 0 auto;
+    margin-left: .5em;
+    padding: .3em .55em;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: $masthead-link-color;
+    font-size: 1.1em;
+    line-height: 1;
+    cursor: pointer;
+
+    &:hover { color: $masthead-link-color-hover; background: rgba(#000, .06); }
+}
+
+$dm-bg:      #18191b;
+$dm-surface: #232528;
+$dm-text:    #d4d6d9;
+$dm-muted:   #a3a8ae;
+$dm-border:  #3a3d42;
+$dm-link:    #8ab4f8;
+$dm-link-hv: #b3cdfb;
+
+html.dark-mode {
+    color-scheme: dark;
+    background: $dm-bg;
+
+    body,
+    .masthead,
+    .greedy-nav { background-color: $dm-bg; }
+
+    body { color: $dm-text; }
+
+    h1, h2, h3, h4, h5, h6, strong, b { color: #eceef0; }
+
+    a,
+    a:visited { color: $dm-link; }
+    a:hover { color: $dm-link-hv; }
+
+    .masthead,
+    .page__content h1,
+    .page__content h2,
+    hr,
+    .paper-box { border-color: $dm-border; }
+
+    .greedy-nav a,
+    .theme-toggle,
+    .author__urls a,
+    .author__bio { color: $dm-muted; }
+    .greedy-nav a:hover,
+    .theme-toggle:hover { color: #fff; }
+    .theme-toggle:hover { background: rgba(#fff, .08); }
+
+    .greedy-nav .hidden-links,
+    .author__urls {
+        background: $dm-surface;
+        border-color: $dm-border;
+        @include breakpoint($large) { background: transparent; }
+    }
+    .greedy-nav .hidden-links:after,
+    .author__urls:after { border-color: $dm-surface transparent; }
+    .greedy-nav .hidden-links:before,
+    .author__urls:before { border-color: $dm-border transparent; }
+
+    code, pre, .highlight { background: $dm-surface; color: $dm-text; }
+    blockquote { border-left-color: $dm-border; }
+
+    .paper-box .paper-box-image img { box-shadow: 3px 3px 6px #000; }
+    img[src*="shields.io"] { filter: none; }
+}

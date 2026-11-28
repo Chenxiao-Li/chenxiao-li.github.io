@@ -21,29 +21,7 @@ redirect_from:
 
 Prior to this, I was a member of [IDKE](http://faculty.neu.edu.cn/zhangfu/zh_CN/more/133536/jsjjgd/) Lab and received my master's degree from [Northeastern University (CN)](https://www.neu.edu.cn/) in 2025, under the supervision of [Prof. Dr. Jingwei Cheng](https://scholar.google.com/citations?user=GrE0Q8gAAAAJ&hl=en), [Prof. Dr. Fu Zhang](https://scholar.google.com/citations?user=nYnHOqoAAAAJ), and [Prof. Dr. Qiang Tong](http://faculty.neu.edu.cn/tongq/zh_CN/index.htm). My three years there were filled with systematic research training and wonderful memories, which became one of the key reasons I aspired to become a researcher.
 
-<!-- Multimodal Learning, Spatial Intelligence, Robotics, AI4Medicine, Knowledge Graph
-
-Multimodal Understanding and Reasoning in Complex Visual Scenarios, Large Vision-Language Models (LVLMs), data-driven strategies, Representation Learning, Semantic Modeling, retrieval and ranking
-
-Active Visual Understanding and Utilization, Robust Visual Information Filtering, Efficient Multimodal Learning and Reasoning -->
-
-<!-- My research interests lie in **Multimodal Understanding and Reasoning in Complex Visual Scenarios**. I am dedicated to enhancing the fundamental capabilities of **Large Vision-Language Models (LVLMs)** through data-driven strategies, enabling them to actively perceive and comprehend multimodal information in open-world environments, while supporting robust knowledge integration, reasoning, and decision-making. I am particularly passionate about **Representation Learning** and **Semantic Modeling** across natural and structured data, including images, language, and knowledge. My goal is to advance LVLMs toward more general, reliable, and reasoning-intensive multimodal intelligence. Therefore, I focus on two complementary research directions in retrieval and ranking:
-
-(1) **Multimodal In-Context Learning** @ Multimodal Learning
-
-(2) **Multimodal Entity Alignment** @ Multimodal Knowledge Graphs
-
-Across these, I am particularly interested in the following research problems:
-
-(1) Active Visual Understanding and Utilization
-
-(2) Robust Visual Information Filtering
-
-(3) Efficient Multimodal Learning and Reasoning
-
-Building upon this, I aim to extend my research to real-world applications in **Medicine** and **Robotics**, fostering trustworthy medical AI and embodied AI that enable more natural, reliable, and human-centered human–computer interaction. -->
-
-
+My research focuses on multimodal understanding and reasoning in complex visual scenarios, with the goal of advancing vision–language models toward more generalizable, reliable, and sophisticated multimodal intelligence. Building on this foundation, I aim to explore real-world applications in embodied AI and medical AI, ultimately enabling more natural, intelligent, and trustworthy human–AI interactions.
 
 <!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total google scholar citations 260000+ (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=C6zKhQwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
