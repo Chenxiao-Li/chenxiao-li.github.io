@@ -25,9 +25,13 @@ My research focuses on multimodal understanding and reasoning in complex visual 
 
 <!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total google scholar citations 260000+ (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=C6zKhQwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
-<span class="contact-line">
-		If you are interested in my field of work, any form of collaboration and communication is welcome. Please feel free to contact me!
-</span>
+<div class="info-box ongoing-box">
+  <div class="ongoing-head">
+    <span class="ongoing-title"><span class="live-dot" aria-hidden="true"></span>Ongoing</span>
+    <span class="ongoing-date"><i class="fas fa-sync-alt fa-spin" aria-hidden="true"></i> Updated: Nov. 2026</span>
+  </div>
+  <p class="contact-line">If you are interested in my field of work, any form of collaboration and communication is welcome. Please feel free to contact me!</p>
+</div>
 
 
 <div class="info-box news-box" markdown="1">

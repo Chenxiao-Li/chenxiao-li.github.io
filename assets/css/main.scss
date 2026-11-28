@@ -283,3 +283,66 @@ html.dark-mode {
     .contact-line { color: $dm-link; }
     .info-box h1 { border-bottom-color: $dm-border; }
 }
+
+/* Ongoing box: pulsing "live" dot + spinning update icon */
+.ongoing-box { margin-top: 1em; padding-top: .8em; }
+
+.ongoing-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: .4em 1em;
+    padding-bottom: .5em;
+    margin-bottom: .6em;
+    border-bottom: 1px solid #e9e0f5;
+}
+
+.ongoing-title {
+    display: inline-flex;
+    align-items: center;
+    gap: .55em;
+    font-weight: 700;
+    font-size: 1.15em;
+}
+
+.ongoing-date {
+    font-size: .85em;
+    color: mix(#fff, $gray, 10%);
+    i { color: $link-color; margin-right: .25em; animation-duration: 3s; }
+}
+
+.ongoing-box .contact-line { margin: 0; }
+
+.live-dot {
+    position: relative;
+    width: .65em;
+    height: .65em;
+    border-radius: 50%;
+    background: $link-color;
+
+    &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 50%;
+        background: $link-color;
+        animation: live-pulse 1.8s ease-out infinite;
+    }
+}
+
+@keyframes live-pulse {
+    0%   { transform: scale(1);   opacity: .7; }
+    100% { transform: scale(2.8); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .live-dot::after, .ongoing-date i { animation: none; }
+}
+
+html.dark-mode {
+    .ongoing-head { border-bottom-color: $dm-border; }
+    .ongoing-date { color: $dm-muted; }
+    .ongoing-date i { color: $dm-link; }
+    .live-dot, .live-dot::after { background: $dm-link; }
+}
