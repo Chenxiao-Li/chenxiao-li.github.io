@@ -441,7 +441,7 @@ html.dark-mode .me { background: rgba($dm-link, .12); color: $dm-text; }   /* so
 .sidebar .author__bio { overflow-wrap: anywhere; }
 
 /* About Me card is the first card: its top lines up with the profile card */
-.about-box { margin-top: 0; }
+.about-box { margin-top: 0; padding-top: 1em; }   /* no heading: give the text its own top space */
 .about-box p:last-of-type { margin-bottom: 0; }
 
 /* Profile card: avatar, name and e-mail centred (desktop column layout) */
