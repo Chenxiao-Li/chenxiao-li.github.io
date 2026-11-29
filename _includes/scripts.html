@@ -37,3 +37,41 @@
 
 {% include analytics.html %}
 {% include fetch_google_scholar_stats.html %}
+
+<script>
+  // Nav robot: patrol, scan, spot the obstacle, jump over it, turn at the ends.
+  (function () {
+    var box = document.querySelector(".nav-robot");
+    if (!box || !window.requestAnimationFrame) return;
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var walker = box.querySelector(".nav-robot__walker"), svg = box.querySelector(".nav-robot__svg");
+    var RW = 56, SPEED = 60, SEE = 90, LOOK_T = 0.5, JUMP_T = 1.0, JUMP_H = 12, TURN_T = 0.9;
+    var x = 0, dir = 1, state = "drive", t0 = 0, jx = 0, last = null;
+    function frame(ts) {
+      if (last === null) last = ts;
+      var dt = Math.min(0.05, (ts - last) / 1000); last = ts;
+      var W = box.clientWidth, maxX = Math.max(0, W - RW), ox = W / 2, y = 0;
+      if (state === "drive") {
+        x += dir * SPEED * dt;
+        var ahead = (ox - (x + RW / 2)) * dir;          // distance to the obstacle in front
+        if (ahead > 0 && ahead < SEE) { state = "look"; t0 = ts; box.classList.add("is-spotting"); }
+        else if (dir > 0 && x >= maxX) { x = maxX; state = "turn"; t0 = ts; }
+        else if (dir < 0 && x <= 0) { x = 0; state = "turn"; t0 = ts; }
+      } else if (state === "look") {
+        if ((ts - t0) / 1000 >= LOOK_T) { state = "jump"; t0 = ts; jx = x; }
+      } else if (state === "jump") {
+        var p = Math.min(1, (ts - t0) / 1000 / JUMP_T);
+        var land = Math.min(maxX, Math.max(0, 2 * ox - RW - jx)); // mirror position past the obstacle
+        x = jx + (land - jx) * p;
+        y = JUMP_H * Math.sin(Math.PI * p);
+        if (p >= 1) { state = "drive"; box.classList.remove("is-spotting"); }
+      } else if (state === "turn") {
+        if ((ts - t0) / 1000 >= TURN_T) { dir = -dir; state = "drive"; }
+      }
+      walker.style.transform = "translate(" + x.toFixed(1) + "px," + (-y).toFixed(1) + "px)";
+      svg.style.transform = dir < 0 ? "scaleX(-1)" : "";
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  })();
+</script>
