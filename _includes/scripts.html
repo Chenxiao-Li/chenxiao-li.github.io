@@ -1,6 +1,21 @@
 <script src="/assets/js/main.min.js"></script>
 
 <script>
+  // Always open the homepage at the very top (old links/bookmarks used /#about-me,
+  // and mobile browsers restore the previous scroll position on reload).
+  (function () {
+    try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (e) {}
+    if (location.hash === "#about-me") {
+      try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+    }
+    if (!location.hash) {
+      window.scrollTo(0, 0);
+      window.addEventListener("load", function () { window.scrollTo(0, 0); });
+    }
+  })();
+</script>
+
+<script>
   (function () {
     var root = document.documentElement;
     var btn = document.getElementById("theme-toggle");
