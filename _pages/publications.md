@@ -5,7 +5,7 @@ excerpt: ""
 author_profile: true
 ---
 
-<p class="pub-note"><sup>†</sup>Equal contribution, <sup>*</sup>Corresponding author</p>
+<div class="info-box pub-note-box"><p class="pub-note"><sup>†</sup>Equal contribution, <sup>*</sup>Corresponding author</p></div>
 <span class='anchor' id='publications'></span>
 
 <div class="info-box pub-box" markdown="1">

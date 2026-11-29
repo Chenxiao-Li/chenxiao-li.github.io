@@ -487,3 +487,10 @@ html.dark-mode .me { background: rgba($dm-link, .2); color: #f1e9ff; }
 @media (max-width: #{$large - 1px}) {
     .sidebar .sidebar-links__list .sidebar-links__static { margin: 0; padding: .1em; }
 }
+
+/* Legend card on the Publications page: first card, top aligned with the profile card */
+.pub-note-box {
+    margin-top: 0;
+    padding: .7em 1.2em;
+    .pub-note { margin: 0; }
+}
