@@ -455,3 +455,16 @@ html.dark-mode .me { background: rgba($dm-link, .2); color: #f1e9ff; }
 
 /* Sidebar sticks where the content starts, so the first cards line up */
 .sidebar.sticky { @include breakpoint($large) { top: 69px; } }
+
+/* Phones/tablets: Links box shows icons only, like the profile icon row above */
+@media (max-width: #{$large - 1px}) {
+    .sidebar-links { padding: .5em .8em; }
+    .sidebar .sidebar-links__list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: .2em .5em;
+        font-size: 1.75em;      /* same size as .author__urls_sm */
+        a { margin: 0; padding: .1em; }
+    }
+    .sidebar-links__text { display: none; }
+}
