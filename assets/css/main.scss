@@ -546,35 +546,35 @@ html.dark-mode .sidebar .author__role { color: $dm-muted; }
     .page .page__content > :last-child { flex: 1 1 auto; }
 }
 
-/* Misc: 2 x 2 hobby cards (icon on top, label below) that fill the box */
+/* Misc: four small hobby blocks (2 x 2) */
 .hobby-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-auto-rows: 1fr;
-    gap: .7em;
+    grid-template-columns: repeat(4, 1fr);   /* one tidy row of four */
+    gap: .5em;
+    margin-top: .2em;
 }
+@media (max-width: 420px) { .hobby-grid { grid-template-columns: 1fr 1fr; } }
 .hobby {
     display: flex;
-    flex-direction: column;
+    flex-direction: column;                  /* icon on top, label below */
     align-items: center;
     justify-content: center;
-    gap: .3em;
-    padding: .7em .5em;
-    border: 1px solid #e4dccd;
-    border-radius: 8px;
-    background: #fffdf8;
-    font-size: .9em;
+    gap: .35em;
+    padding: .6em .2em .5em;
     text-align: center;
-    transition: transform .15s ease, border-color .15s ease;
-    &:hover { transform: translateY(-2px); border-color: $link-color; }
+    min-width: 0;
+    border: 1px solid rgba($link-color, .15);
+    border-radius: 8px;
+    background: rgba($link-color, .04);
+    font-size: .8em;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
 }
-.hobby-ico { font-size: 1.6em; line-height: 1; }
+.hobby-ico { font-size: 1.7em; line-height: 1; }
 html.dark-mode .hobby {
-    background: $dm-bg;
-    border-color: $dm-border;
-    &:hover { border-color: $dm-link; }
+    border-color: rgba($dm-link, .18);
+    background: rgba($dm-link, .06);
 }
-.misc-box > p { margin-bottom: .7em; }
 
 /* Spare column height goes to Misc only: its tiles grow, Academic Services stays compact */
 .info-col > .info-box:not(:last-child) { flex: 0 0 auto; }

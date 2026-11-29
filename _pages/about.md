@@ -66,16 +66,15 @@ Feel free to check out my [publications](/publications/){: target="_self"} for m
 # 🎨 Misc
 {: #misc }
 
-Beyond my academic pursuits, I find joy in:
-
 <div class="hobby-grid">
   <div class="hobby"><span class="hobby-ico">🏃</span><span>Running</span></div>
   <div class="hobby"><span class="hobby-ico">🏸</span><span>Badminton</span></div>
-  <div class="hobby"><span class="hobby-ico">🏞️</span><span>Exploring new places</span></div>
-  <div class="hobby"><span class="hobby-ico">🍳</span><span>Experimenting in the kitchen</span></div>
+  <div class="hobby"><span class="hobby-ico">🏞️</span><span>Exploring</span></div>
+  <div class="hobby"><span class="hobby-ico">🍳</span><span>Cooking</span></div>
 </div>
 
 </div>
+
 </div>
 <div class="info-col" markdown="1">
 <div class="info-box" markdown="1">
