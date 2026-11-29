@@ -522,10 +522,11 @@ html.dark-mode .sidebar .sidebar-links__list .sidebar-links__sep { border-top-co
     font-weight: normal;
 }
 html.dark-mode .sidebar .author__role { color: $dm-muted; }
+/* e-mail and role: identical fixed size; card padding trimmed so the role fits on one line on desktop */
+.sidebar .author__bio,
+.sidebar .author__role { font-size: .93em; }
 @include breakpoint($large) {
-    .sidebar .profile_box .author__content { container-type: inline-size; }
-    /* one line: shrink just enough to fit the card width */
-    .sidebar .author__role { white-space: nowrap; font-size: min(1em, 5.2cqi); }
+    .sidebar .profile_box { padding-left: .8em; padding-right: .8em; }
 }
 
 /* Desktop: left and right columns end at the same height.

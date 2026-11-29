@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Chenxiao Li"
   avatar           : "/images/profile.png"
-  bio              : "[at] my [dot] unt [dot] edu"
+  bio              : "Email: [at] my [dot] unt [dot] edu"
   role             : "PhD Student on Multimodal Understanding"
   location         : "Denton, TX, USA"
   cv               : "/CV.pdf"
