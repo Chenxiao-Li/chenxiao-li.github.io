@@ -549,22 +549,34 @@ html.dark-mode .sidebar .author__role { color: $dm-muted; }
 /* Misc: four small hobby blocks (2 x 2) */
 .hobby-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: .6em;
+    grid-template-columns: repeat(4, 1fr);   /* one tidy row of four */
+    gap: .5em;
     margin-top: .2em;
 }
+@media (max-width: 420px) { .hobby-grid { grid-template-columns: 1fr 1fr; } }
 .hobby {
     display: flex;
+    flex-direction: column;                  /* icon on top, label below */
     align-items: center;
-    gap: .5em;
-    padding: .5em .7em;
+    justify-content: center;
+    gap: .35em;
+    padding: .6em .2em .5em;
+    text-align: center;
+    min-width: 0;
     border: 1px solid rgba($link-color, .15);
     border-radius: 8px;
     background: rgba($link-color, .04);
-    font-size: .95em;
+    font-size: .8em;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
 }
-.hobby-ico { font-size: 1.25em; line-height: 1; }
+.hobby-ico { font-size: 1.7em; line-height: 1; }
 html.dark-mode .hobby {
     border-color: rgba($dm-link, .18);
     background: rgba($dm-link, .06);
 }
+
+/* Spare column height goes to Misc only: its tiles grow, Academic Services stays compact */
+.info-col > .info-box:not(:last-child) { flex: 0 0 auto; }
+.misc-box { display: flex; flex-direction: column; }
+.misc-box .hobby-grid { flex: 1 1 auto; }

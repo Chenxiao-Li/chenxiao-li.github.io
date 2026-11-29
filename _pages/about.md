@@ -61,7 +61,7 @@ Feel free to check out my [publications](/publications/){: target="_self"} for m
 **Reviewer for:** NAACL 2027, ICLR 2027, IAB @ NeurIPS 2026 Workshop, EMNLP 2026
 
 </div>
-<div class="info-box" markdown="1">
+<div class="info-box misc-box" markdown="1">
 
 # 🎨 Misc
 {: #misc }
