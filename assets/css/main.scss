@@ -516,13 +516,17 @@ html.dark-mode .sidebar .sidebar-links__list .sidebar-links__sep { border-top-co
 .info-box li { margin-bottom: .2em; }
 
 /* Role line under the e-mail in the profile card */
+/* same look as the e-mail line (inherits .author__bio-like colour/weight) */
 .sidebar .author__role {
-    margin: .1em 0 .3em;
-    font-size: .9em;
-    font-weight: 600;
-    color: $link-color;
+    margin: 0 0 .3em;
+    font-weight: normal;
 }
-html.dark-mode .sidebar .author__role { color: $dm-link; }
+html.dark-mode .sidebar .author__role { color: $dm-muted; }
+@include breakpoint($large) {
+    .sidebar .profile_box .author__content { container-type: inline-size; }
+    /* one line: shrink just enough to fit the card width */
+    .sidebar .author__role { white-space: nowrap; font-size: min(1em, 5.2cqi); }
+}
 
 /* Desktop: left and right columns end at the same height.
    #main becomes a row of two stretched columns; the last card on each side grows. */
