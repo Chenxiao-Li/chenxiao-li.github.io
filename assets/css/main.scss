@@ -431,7 +431,7 @@ html.dark-mode {
     font-weight: 700;
     white-space: nowrap;
 }
-html.dark-mode .me { background: rgba($dm-link, .2); color: #f1e9ff; }
+html.dark-mode .me { background: rgba($dm-link, .12); color: $dm-text; }   /* softer in dark mode */
 
 /* Sidebar text never spills outside its cards */
 .sidebar .profile_box,

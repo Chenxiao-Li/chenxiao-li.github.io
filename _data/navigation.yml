@@ -1,4 +1,3 @@
 # main links (the "Homepage" item is hard-coded in _includes/masthead.html)
-main:
-  - title: "Publications"
-    url: "/publications/"
+# Publications is linked from the end of the About Me text instead.
+main: []
