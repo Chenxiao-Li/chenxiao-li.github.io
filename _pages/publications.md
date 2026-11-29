@@ -2,7 +2,7 @@
 permalink: /publications/
 title: "Publications"
 excerpt: ""
-author_profile: true
+author_profile: false
 ---
 
 <div class="info-box pub-note-box"><p class="pub-note"><sup>†</sup>Equal contribution, <sup>*</sup>Corresponding author</p></div>

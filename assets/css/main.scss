@@ -664,3 +664,13 @@ html.dark-mode .nav-robot__cone { fill-opacity: .22; stroke-opacity: .5; }
 @media (prefers-reduced-motion: reduce) {
     .nav-robot__walker, .nav-robot__svg, .nav-robot__head, .nav-robot__track { animation: none; }
 }
+
+/* Pages without the profile sidebar (Publications) use the full content width */
+.page.page--full {
+    @include breakpoint($large) {
+        float: none;
+        width: 100%;
+        margin-right: 0;
+        padding-left: 0;
+    }
+}
