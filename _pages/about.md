@@ -34,7 +34,7 @@ My research focuses on multimodal understanding and reasoning in complex visual 
     <span class="ongoing-title"><span class="live-dot" aria-hidden="true"></span>Ongoing</span>
     <span class="ongoing-date"><i class="fas fa-sync-alt fa-spin" aria-hidden="true"></i> Updated: Nov. 2026</span>
   </div>
-  <p class="contact-line">Open to collaboration and communication — feel free to contact me!</p>
+  <p class="contact-line">Open to collaboration and communication. Feel free to reach out!</p>
 </div>
 
 
