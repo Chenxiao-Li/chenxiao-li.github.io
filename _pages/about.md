@@ -15,10 +15,9 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<div class="info-box about-box" markdown="1">
+<div class="info-box about-box" id="about-me" markdown="1">
 
 # 👋 About Me
-{: #about-me }
 
 Hi there! I am currently a first-year PhD student advised by [Prof. Dr. Heng Fan](https://hengfan2010.github.io/) and co-advised by [Prof. Dr. Yunhe Feng](https://yunhefeng.me/) in the [Department of Computer Science and Engineering](https://engineering.unt.edu/cse/) at the [University of North Texas](https://www.unt.edu/index.html) (UNT), Denton, TX. 
 
