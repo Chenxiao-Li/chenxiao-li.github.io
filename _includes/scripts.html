@@ -39,44 +39,79 @@
 {% include fetch_google_scholar_stats.html %}
 
 <script>
-  // Nav robot: patrol, scan, spot the obstacle, jump over it, turn at the ends.
+  // Nav robot + squirrel: both patrol the bar. When the robot sees the squirrel ahead,
+  // it slows down and stares (the squirrel freezes and looks back), stops, and jumps over it.
   (function () {
     var box = document.querySelector(".nav-robot");
     if (!box || !window.requestAnimationFrame) return;
     if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     var walker = box.querySelector(".nav-robot__walker"), svg = box.querySelector(".nav-robot__svg");
-    var RW = 56, OBS = 9;                // half widths: robot 28, crate 9
-    var SPEED = 60, SLOW = 28;           // px/s: patrol, approaching the crate
-    var SEE = 130;                       // centre distance at which it spots the crate
-    var GAP = RW / 2 + OBS + 5;          // jump from just in front of the crate
-    var LOOK_T = 0.35, JUMP_T = 0.75, JUMP_H = 13, TURN_T = 0.9;
-    var x = 0, dir = 1, state = "drive", t0 = 0, jx = 0, last = null;
+    var sq = box.querySelector(".nav-robot__squirrel"), sqSvg = sq.querySelector("svg");
+    sq.style.left = "0"; sq.style.marginLeft = "0";
+
+    var RW = 56, SW = 24;                       // robot / squirrel widths
+    var SPEED = 60, SLOW = 28, SQ_SPEED = 38;   // px/s
+    var SEE = 140;                              // robot spots the squirrel (centre distance)
+    var GAP = RW / 2 + SW / 2 + 6;              // stop just in front of it, then jump
+    var LOOK_T = 0.35, JUMP_T = 0.75, JUMP_H = 13, TURN_T = 0.9, RESUME_T = 0.35;
+
+    var x = 0, dir = 1, state = "drive", t0 = 0, jx = 0, land = 0, last = null;
+    var sx = null, sdir = -1, frozen = false, resumeAt = 0, pauseUntil = 0;
     function smooth(p) { return p * p * (3 - 2 * p); }
+    function unspot(ts) { box.classList.remove("is-spotting"); frozen = false; resumeAt = ts + RESUME_T * 1000; }
+
     function frame(ts) {
       if (last === null) last = ts;
       var dt = Math.min(0.05, (ts - last) / 1000); last = ts;
-      var W = box.clientWidth, maxX = Math.max(0, W - RW), ox = W / 2, y = 0;
-      var ahead = (ox - (x + RW / 2)) * dir;   // centre distance to the crate in front (>0 = ahead)
+      var W = box.clientWidth, maxX = Math.max(0, W - RW), y = 0;
+      if (sx === null) sx = W * 0.72;
+      var sMin = SW / 2, sMax = Math.max(sMin, W - SW / 2);
+
+      /* ---- robot ---- */
       if (state === "drive" || state === "approach") {
         x += dir * (state === "approach" ? SLOW : SPEED) * dt;
-        ahead = (ox - (x + RW / 2)) * dir;
-        if (state === "drive" && ahead > GAP && ahead < SEE) { state = "approach"; box.classList.add("is-spotting"); }
-        if (state === "approach" && ahead <= GAP) { state = "look"; t0 = ts; }
-        if (dir > 0 && x >= maxX) { x = maxX; state = "turn"; t0 = ts; box.classList.remove("is-spotting"); }
-        else if (dir < 0 && x <= 0) { x = 0; state = "turn"; t0 = ts; box.classList.remove("is-spotting"); }
+        var ahead = (sx - (x + RW / 2)) * dir;            // squirrel distance in front of the robot
+        if (state === "drive" && ahead > GAP && ahead < SEE) { state = "approach"; box.classList.add("is-spotting"); frozen = true; }
+        else if (state === "approach" && ahead <= 0) { state = "drive"; unspot(ts); }
+        else if (state === "approach" && ahead <= GAP) { state = "look"; t0 = ts; }
+        if (dir > 0 && x >= maxX) { x = maxX; state = "turn"; t0 = ts; unspot(ts); }
+        else if (dir < 0 && x <= 0) { x = 0; state = "turn"; t0 = ts; unspot(ts); }
       } else if (state === "look") {
-        if ((ts - t0) / 1000 >= LOOK_T) { state = "jump"; t0 = ts; jx = x; }
+        if ((ts - t0) / 1000 >= LOOK_T) {
+          jx = x; land = 2 * sx - RW - x;                  // mirror position on the far side
+          if (land < 0 || land > maxX) { state = "turn"; t0 = ts; unspot(ts); }  // no room: turn back
+          else { state = "jump"; t0 = ts; }
+        }
       } else if (state === "jump") {
         var p = Math.min(1, (ts - t0) / 1000 / JUMP_T);
-        var land = Math.min(maxX, Math.max(0, 2 * ox - RW - jx));  // mirror point just past the crate
-        x = jx + (land - jx) * smooth(p);                           // little horizontal motion at take-off/landing
-        y = JUMP_H * Math.pow(Math.sin(Math.PI * p), 0.35);         // quick up, flat top, quick down
-        if (p >= 1) { state = "drive"; box.classList.remove("is-spotting"); }
+        x = jx + (land - jx) * smooth(p);
+        y = JUMP_H * Math.pow(Math.sin(Math.PI * p), 0.35);
+        if (p >= 1) { state = "drive"; unspot(ts); }
       } else if (state === "turn") {
         if ((ts - t0) / 1000 >= TURN_T) { dir = -dir; state = "drive"; }
       }
+
+      /* ---- squirrel ---- */
+      var rcx = x + RW / 2, hop = 0, face = sdir;
+      var still = frozen || state === "jump" || ts < resumeAt;
+      if (still) {
+        face = rcx > sx ? 1 : -1;                          // watch the robot
+      } else if (ts >= pauseUntil) {
+        sx += sdir * SQ_SPEED * dt;
+        if (sx >= sMax) { sx = sMax; sdir = -1; }
+        if (sx <= sMin) { sx = sMin; sdir = 1; }
+        var behind = (rcx - sx) * sdir;                    // robot ahead of the squirrel?
+        if (behind > 0 && behind < RW / 2 + SW / 2 + 8 && dir === sdir) sdir = -sdir; // don't bump its back
+        if (Math.random() < dt * 0.25) pauseUntil = ts + 500 + Math.random() * 900;   // stop and sniff
+        hop = 2.5 * Math.abs(Math.sin(ts / 1000 * 13));
+        face = sdir;
+      }
+      sq.classList.toggle("is-alert", frozen);
+
       walker.style.transform = "translate(" + x.toFixed(1) + "px," + (-y).toFixed(1) + "px)";
       svg.style.transform = dir < 0 ? "scaleX(-1)" : "";
+      sq.style.transform = "translate(" + (sx - SW / 2).toFixed(1) + "px," + (-hop).toFixed(1) + "px)";
+      sqSvg.style.transform = face < 0 ? "scaleX(-1)" : "";
       requestAnimationFrame(frame);
     }
     requestAnimationFrame(frame);
