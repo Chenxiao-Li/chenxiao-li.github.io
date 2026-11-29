@@ -31,7 +31,7 @@ Chenglong Lu<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>, J
 </div>
 <div class="info-box pub-box" markdown="1">
 
-## Visual Tracking
+## Video Understanding
 
 **LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking**  
 Liang Peng<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>,Libo Zhang, Xingping Dong<sup>\*</sup>, and Heng Fan<sup>\*</sup>  
