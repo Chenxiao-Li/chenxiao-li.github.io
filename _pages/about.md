@@ -64,7 +64,12 @@ My research focuses on multimodal understanding and reasoning in complex visual 
 # 🎨 Misc
 {: #misc }
 
-Beyond my academic pursuits, I find joy in running🏃, playing badminton🏸, exploring new places🏞️ and experimenting in the kitchen🍳.
+<div class="hobby-grid">
+  <div class="hobby"><span class="hobby-ico">🏃</span><span>Running</span></div>
+  <div class="hobby"><span class="hobby-ico">🏸</span><span>Badminton</span></div>
+  <div class="hobby"><span class="hobby-ico">🏞️</span><span>Exploring</span></div>
+  <div class="hobby"><span class="hobby-ico">🍳</span><span>Cooking</span></div>
+</div>
 
 </div>
 

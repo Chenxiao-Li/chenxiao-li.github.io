@@ -545,3 +545,26 @@ html.dark-mode .sidebar .author__role { color: $dm-muted; }
     .page .page__content { flex: 1 1 auto; }
     .page .page__content > :last-child { flex: 1 1 auto; }
 }
+
+/* Misc: four small hobby blocks (2 x 2) */
+.hobby-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: .6em;
+    margin-top: .2em;
+}
+.hobby {
+    display: flex;
+    align-items: center;
+    gap: .5em;
+    padding: .5em .7em;
+    border: 1px solid rgba($link-color, .15);
+    border-radius: 8px;
+    background: rgba($link-color, .04);
+    font-size: .95em;
+}
+.hobby-ico { font-size: 1.25em; line-height: 1; }
+html.dark-mode .hobby {
+    border-color: rgba($dm-link, .18);
+    background: rgba($dm-link, .06);
+}
