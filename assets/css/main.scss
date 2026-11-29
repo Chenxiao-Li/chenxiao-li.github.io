@@ -209,7 +209,8 @@ html.dark-mode {
     margin-top: $box-gap;
     align-items: stretch;
 
-    @include breakpoint($medium) { grid-template-columns: 1fr 1fr; }
+    /* right column wider: Awards wraps less, so both columns end at about the same height */
+    @include breakpoint($medium) { grid-template-columns: 1fr 1.5fr; }
 }
 
 .info-col {
@@ -505,3 +506,11 @@ html.dark-mode .sidebar .sidebar-links__list .sidebar-links__sep { border-top-co
 @media (max-width: #{$large - 1px}) {
     .sidebar .sidebar-links__list .sidebar-links__sep { display: none; }
 }
+
+/* Tighter cards: no trailing margin inside a card, compact lists */
+.info-box > :last-child,
+.info-box > :last-child > :last-child,
+.info-box ul:last-child,
+.info-box p:last-child { margin-bottom: 0; }
+.info-box { padding-bottom: .9em; }
+.info-box li { margin-bottom: .2em; }
