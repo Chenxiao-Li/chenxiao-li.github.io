@@ -118,7 +118,7 @@ $box-gap: 1.1rem;   /* one spacing for every card, left and right */
     display: flex;
     align-items: center;
 
-    #site-nav { flex: 1 1 auto; }
+    #site-nav { flex: 0 0 auto; }
 }
 
 .theme-toggle {
@@ -580,3 +580,87 @@ html.dark-mode .hobby {
 .info-col > .info-box:not(:last-child) { flex: 0 0 auto; }
 .misc-box { display: flex; flex-direction: column; }
 .misc-box .hobby-grid { flex: 1 1 auto; }
+
+/* ==========================================================================
+   Nav robot: a line-art tracked robot patrols between "Homepage" and the
+   theme toggle, shaking its head; the cone is its field of view (visual search)
+   ========================================================================== */
+.nav-robot {
+    position: relative;
+    flex: 1 1 auto;
+    height: 38px;              /* fits the nav bar; room for head + view cone */
+    min-width: 90px;
+    margin: 0 .5em;
+    color: $link-color;
+    overflow: hidden;
+}
+html.dark-mode .nav-robot { color: $dm-link; }
+html.dark-mode .nav-robot__cone { fill-opacity: .22; stroke-opacity: .5; }
+
+.nav-robot__walker {
+    position: absolute;
+    bottom: 1px;
+    left: 0;
+    width: 56px;
+    height: 35px;
+    animation: robot-patrol 18s ease-in-out infinite;
+}
+
+.nav-robot__svg {
+    display: block;
+    overflow: visible;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    animation: robot-face 18s step-end infinite;
+    transform-origin: 50% 50%;
+}
+
+.nav-robot__eye,
+.nav-robot__dot { fill: currentColor; stroke: none; }
+
+.nav-robot__cone {
+    fill: currentColor;
+    fill-opacity: .14;
+    stroke: currentColor;
+    stroke-opacity: .35;
+    stroke-width: .8;
+    stroke-dasharray: 2 2;
+}
+
+.nav-robot__head {
+    transform-box: view-box;
+    transform-origin: 24px 11px;
+    animation: robot-look 2.6s ease-in-out infinite alternate;
+}
+
+.nav-robot__track {
+    stroke-dasharray: 3 2.2;
+    animation: robot-tread .5s linear infinite;
+}
+
+/* drive right, pause, turn, drive back, pause, turn */
+@keyframes robot-patrol {
+    0%, 4%    { left: 0; }
+    46%, 54%  { left: calc(100% - 56px); }
+    96%, 100% { left: 0; }
+}
+/* face the direction of travel */
+@keyframes robot-face {
+    0%   { transform: scaleX(1); }
+    50%  { transform: scaleX(-1); }
+}
+/* head sweeps up/down-ish and side to side: the search */
+@keyframes robot-look {
+    0%   { transform: rotate(-16deg); }
+    35%  { transform: rotate(6deg); }
+    65%  { transform: rotate(-4deg); }
+    100% { transform: rotate(14deg); }
+}
+@keyframes robot-tread { to { stroke-dashoffset: -5.2; } }
+
+@media (prefers-reduced-motion: reduce) {
+    .nav-robot__walker, .nav-robot__svg, .nav-robot__head, .nav-robot__track { animation: none; }
+}
