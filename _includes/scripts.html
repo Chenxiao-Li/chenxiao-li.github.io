@@ -45,25 +45,32 @@
     if (!box || !window.requestAnimationFrame) return;
     if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     var walker = box.querySelector(".nav-robot__walker"), svg = box.querySelector(".nav-robot__svg");
-    var RW = 56, SPEED = 60, SEE = 90, LOOK_T = 0.5, JUMP_T = 1.0, JUMP_H = 12, TURN_T = 0.9;
+    var RW = 56, OBS = 9;                // half widths: robot 28, crate 9
+    var SPEED = 60, SLOW = 28;           // px/s: patrol, approaching the crate
+    var SEE = 130;                       // centre distance at which it spots the crate
+    var GAP = RW / 2 + OBS + 5;          // jump from just in front of the crate
+    var LOOK_T = 0.35, JUMP_T = 0.75, JUMP_H = 13, TURN_T = 0.9;
     var x = 0, dir = 1, state = "drive", t0 = 0, jx = 0, last = null;
+    function smooth(p) { return p * p * (3 - 2 * p); }
     function frame(ts) {
       if (last === null) last = ts;
       var dt = Math.min(0.05, (ts - last) / 1000); last = ts;
       var W = box.clientWidth, maxX = Math.max(0, W - RW), ox = W / 2, y = 0;
-      if (state === "drive") {
-        x += dir * SPEED * dt;
-        var ahead = (ox - (x + RW / 2)) * dir;          // distance to the obstacle in front
-        if (ahead > 0 && ahead < SEE) { state = "look"; t0 = ts; box.classList.add("is-spotting"); }
-        else if (dir > 0 && x >= maxX) { x = maxX; state = "turn"; t0 = ts; }
-        else if (dir < 0 && x <= 0) { x = 0; state = "turn"; t0 = ts; }
+      var ahead = (ox - (x + RW / 2)) * dir;   // centre distance to the crate in front (>0 = ahead)
+      if (state === "drive" || state === "approach") {
+        x += dir * (state === "approach" ? SLOW : SPEED) * dt;
+        ahead = (ox - (x + RW / 2)) * dir;
+        if (state === "drive" && ahead > GAP && ahead < SEE) { state = "approach"; box.classList.add("is-spotting"); }
+        if (state === "approach" && ahead <= GAP) { state = "look"; t0 = ts; }
+        if (dir > 0 && x >= maxX) { x = maxX; state = "turn"; t0 = ts; box.classList.remove("is-spotting"); }
+        else if (dir < 0 && x <= 0) { x = 0; state = "turn"; t0 = ts; box.classList.remove("is-spotting"); }
       } else if (state === "look") {
         if ((ts - t0) / 1000 >= LOOK_T) { state = "jump"; t0 = ts; jx = x; }
       } else if (state === "jump") {
         var p = Math.min(1, (ts - t0) / 1000 / JUMP_T);
-        var land = Math.min(maxX, Math.max(0, 2 * ox - RW - jx)); // mirror position past the obstacle
-        x = jx + (land - jx) * p;
-        y = JUMP_H * Math.sin(Math.PI * p);
+        var land = Math.min(maxX, Math.max(0, 2 * ox - RW - jx));  // mirror point just past the crate
+        x = jx + (land - jx) * smooth(p);                           // little horizontal motion at take-off/landing
+        y = JUMP_H * Math.pow(Math.sin(Math.PI * p), 0.35);         // quick up, flat top, quick down
         if (p >= 1) { state = "drive"; box.classList.remove("is-spotting"); }
       } else if (state === "turn") {
         if ((ts - t0) / 1000 >= TURN_T) { dir = -dir; state = "drive"; }

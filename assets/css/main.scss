@@ -118,7 +118,7 @@ $box-gap: 1.1rem;   /* one spacing for every card, left and right */
     display: flex;
     align-items: center;
 
-    #site-nav { flex: 0 0 auto; }
+    #site-nav { flex: 0 0 auto; min-width: 0; }   /* only "Homepage": no 250px reserve, robot starts right after it */
 }
 
 .theme-toggle {
@@ -682,3 +682,6 @@ html.dark-mode .nav-robot__cone { fill-opacity: .22; stroke-opacity: .5; }
         padding-left: 0;
     }
 }
+
+.masthead__menu-item--lg.masthead__menu-home-item { padding-right: 0; }
+.nav-robot { margin-left: .2em; }
