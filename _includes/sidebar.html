@@ -10,7 +10,6 @@
       {% if author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ author.linkedin }}" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-fw fa-linkedin-in" aria-hidden="true"></i><span class="sidebar-links__text"> LinkedIn</span></a></li>{% endif %}
       {% if author.github %}<li><a href="https://github.com/{{ author.github }}" title="Github" aria-label="Github"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="sidebar-links__text"> Github</span></a></li>{% endif %}
       {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}" title="Google Scholar" aria-label="Google Scholar"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i><span class="sidebar-links__text"> Google Scholar</span></a></li>{% endif %}
-      <li class="sidebar-links__sep" aria-hidden="true"></li>
       {% for l in site.data.links %}<li><a href="{{ l.url }}" title="{{ l.title }}" aria-label="{{ l.title }}"><i class="fas fa-fw fa-{{ l.icon }}" aria-hidden="true"></i><span class="sidebar-links__text"> {{ l.title }}</span></a></li>{% endfor %}
     </ul>
   </div>

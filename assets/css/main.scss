@@ -480,17 +480,10 @@ html.dark-mode .me { background: rgba($dm-link, .2); color: #f1e9ff; }
     padding: 2px 5px 2px 0;
     font-size: $type-size-5;
 }
-.sidebar-links__sep {
-    height: 0;
-    margin: .5em 0 .7em;
-    border-top: 1px solid #e4dccd;
-}
-html.dark-mode .sidebar-links__sep { border-top-color: $dm-border; }
 
 /* Landing on /#about-me keeps the whole card below the sticky header */
 #about-me { scroll-margin-top: 80px; }
 
 @media (max-width: #{$large - 1px}) {
     .sidebar .sidebar-links__list .sidebar-links__static { margin: 0; padding: .1em; }
-    .sidebar-links__sep { display: none; }
 }
