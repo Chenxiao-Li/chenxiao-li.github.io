@@ -210,7 +210,8 @@ html.dark-mode {
     align-items: stretch;
 
     /* right column wider: Awards wraps less, so both columns end at about the same height */
-    @include breakpoint($medium) { grid-template-columns: 1fr 1.5fr; }
+    /* two columns only on wide screens; narrower windows stack the cards full width */
+    @media (min-width: 1100px) { grid-template-columns: 1fr 1.5fr; }
 }
 
 .info-col {
@@ -537,7 +538,7 @@ html.dark-mode .sidebar .author__role { color: $dm-muted; }
     gap: .5em;
     margin-top: .2em;
 }
-@media (max-width: 420px) { .hobby-grid { grid-template-columns: 1fr 1fr; } }
+
 .hobby {
     display: flex;
     flex-direction: column;                  /* icon on top, label below */
@@ -552,7 +553,7 @@ html.dark-mode .sidebar .author__role { color: $dm-muted; }
     background: rgba($link-color, .04);
     font-size: .8em;
     line-height: 1.2;
-    overflow-wrap: anywhere;
+    white-space: nowrap;
 }
 .hobby-ico { font-size: 1.7em; line-height: 1; }
 html.dark-mode .hobby {
@@ -563,7 +564,9 @@ html.dark-mode .hobby {
 /* Spare column height goes to Misc only: its tiles grow, Academic Services stays compact */
 .info-col > .info-box:not(:last-child) { flex: 0 0 auto; }
 .misc-box { display: flex; flex-direction: column; }
-.misc-box .hobby-grid { flex: 1 1 auto; }
+.misc-box { container-type: inline-size; }
+.misc-box .hobby-grid { flex: 1 1 auto; align-content: center; }   /* tiles keep their size, spare space around them */
+@container (max-width: 330px) { .hobby-grid { grid-template-columns: 1fr 1fr; } }  /* narrow card: 2 x 2 */
 
 /* ==========================================================================
    Nav robot: a line-art tracked robot patrols between "Homepage" and the
