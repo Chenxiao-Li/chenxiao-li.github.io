@@ -689,3 +689,26 @@ html.dark-mode .nav-robot__squirrel { color: #d9a066; }
 
 .masthead__menu-item--lg.masthead__menu-home-item { padding-right: 0; }
 .nav-robot { margin-left: .2em; }
+
+/* Selected Awards: a scroll window whose bottom lines up with Misc.
+   On wide screens the awards column takes no height of its own, so the row height
+   comes from the left column (Services + Misc); the list scrolls inside. */
+@media (min-width: 1100px) {
+    .awards-col { position: relative; }
+    .awards-box {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+    }
+    .awards-box ul { flex: 1 1 auto; min-height: 0; }
+}
+.awards-box ul {
+    overflow-y: auto;
+    padding-right: .4em;
+    overscroll-behavior: contain;
+}
+/* stacked layout: give the list its own window height */
+@media (max-width: 1099px) {
+    .awards-box ul { max-height: 12em; }
+}

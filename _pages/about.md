@@ -74,8 +74,8 @@ My research focuses on multimodal understanding and reasoning in complex visual 
 </div>
 
 </div>
-<div class="info-col" markdown="1">
-<div class="info-box" markdown="1">
+<div class="info-col awards-col" markdown="1">
+<div class="info-box awards-box" markdown="1">
 
 # 🏅 Selected Awards
 {: #selected-awards }
