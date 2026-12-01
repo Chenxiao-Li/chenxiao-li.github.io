@@ -529,22 +529,6 @@ html.dark-mode .sidebar .author__role { color: $dm-muted; }
     .sidebar .profile_box { padding-left: .8em; padding-right: .8em; }
 }
 
-/* Desktop: left and right columns end at the same height.
-   #main becomes a row of two stretched columns; the last card on each side grows. */
-@include breakpoint($large) {
-    #main { display: flex; align-items: stretch; }
-    #main::before, #main::after { display: none; }
-
-    .sidebar.sticky { position: static; display: flex; flex-direction: column; margin-bottom: 0; }
-    .sidebar-links { flex: 1 1 auto; }
-
-    .page,
-    .page .page__inner-wrap,
-    .page .page__content { display: flex; flex-direction: column; }
-    .page .page__inner-wrap,
-    .page .page__content { flex: 1 1 auto; }
-    .page .page__content > :last-child { flex: 1 1 auto; }
-}
 
 /* Misc: four small hobby blocks (2 x 2) */
 .hobby-grid {
