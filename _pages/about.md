@@ -30,9 +30,9 @@ My research focuses on multimodal understanding and reasoning in complex visual 
 <div class="info-box ongoing-box">
   <div class="ongoing-head">
     <span class="ongoing-title"><span class="live-dot" aria-hidden="true"></span>Ongoing</span>
-    <span class="ongoing-date"><i class="fas fa-sync-alt fa-spin" aria-hidden="true"></i> Updated: Nov. 2026</span>
+    <span class="ongoing-date"><i class="fas fa-sync-alt fa-spin" aria-hidden="true"></i> Updated: Dec. 2026</span>
   </div>
-  <p class="contact-line">Open to collaboration and communication. Feel free to reach out!</p>
+  <p class="contact-line">I am seeking a research internship for Summer 2027 on visual understanding, embodied AI, and medical AI. Feel free to reach out!</p>
 </div>
 
 
