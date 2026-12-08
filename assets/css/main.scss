@@ -710,3 +710,15 @@ html.dark-mode .hl { background: rgba($dm-link, .14); color: #ece6f5; }
 /* Ongoing line: plain text, only the key phrases are highlighted */
 .ongoing-box .contact-line { font-weight: normal; color: inherit; }
 html.dark-mode .ongoing-box .contact-line { color: inherit; }
+
+/* Highlights = purple text like links (no tinted background): About/Ongoing phrases and my name */
+.hl,
+.me {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    color: $link-color;
+    font-weight: 700;
+}
+html.dark-mode .hl,
+html.dark-mode .me { background: none; color: $dm-link; }
