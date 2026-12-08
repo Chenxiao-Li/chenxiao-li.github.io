@@ -32,7 +32,7 @@ Prior to this, I was a member of [IDKE](http://faculty.neu.edu.cn/zhangfu/zh_CN/
     <span class="ongoing-title"><span class="live-dot" aria-hidden="true"></span>Ongoing</span>
     <span class="ongoing-date"><i class="fas fa-sync-alt fa-spin" aria-hidden="true"></i> Updated: Dec. 2026</span>
   </div>
-  <p class="contact-line">I am seeking a research internship for Summer 2027 on visual understanding, embodied AI, and medical AI. Feel free to reach out!</p>
+  <p class="contact-line">I am seeking a <span class="hl">research internship</span> for <span class="hl">Summer 2027</span>. Feel free to reach out!</p>
 </div>
 
 
