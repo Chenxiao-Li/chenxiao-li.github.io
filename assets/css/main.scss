@@ -695,3 +695,14 @@ html.dark-mode .nav-robot__squirrel { color: #d9a066; }
 .page__content > .about-box,
 .page__content > .pub-note-box { margin-top: 0; }
 .news-scroll { max-height: none; overflow: visible; }   /* News shows everything, no scroll window */
+
+/* Highlighted key phrases in About Me */
+.hl {
+    padding: .05em .25em;
+    border-radius: 4px;
+    background: rgba($link-color, .1);
+    font-weight: 600;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;      /* keeps the tint tidy when a phrase wraps */
+}
+html.dark-mode .hl { background: rgba($dm-link, .14); color: #ece6f5; }
