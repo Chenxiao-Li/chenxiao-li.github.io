@@ -10,6 +10,24 @@ author_profile: false
 
 <div class="info-box pub-box" markdown="1">
 
+## Video Understanding
+
+**LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking**  
+Liang Peng<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>,Libo Zhang, Xingping Dong<sup>\*</sup>, and Heng Fan<sup>\*</sup>  
+🎓 In: ***arXiv*** \| 📄 [Paper](https://arxiv.org/pdf/2609.33306v1)
+
+</div>
+<div class="info-box pub-box" markdown="1">
+
+## Medical Imaging AI
+
+**PCRP: Progressive Coarse-to-Fine Refinement for Pathology Grounding**  
+Liang Peng<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>,Shaohua Dong, Bohan Tan, Zhipeng Zhang, and Xingping Dong<sup>\*</sup>  
+🎓 In: ***MICCAI 2026*** \| 📄 [Paper](https://papers.miccai.org/miccai-2026/paper/4084_paper.pdf)
+
+</div>
+<div class="info-box pub-box" markdown="1">
+
 ## Multimodal Retrieval & Ranking
 
 **Knowing When to Trust Images: Reliability-Aware Multi-modal Entity Alignment**  
@@ -27,23 +45,5 @@ Chenglong Lu<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>, J
 **Exploring the Impacts of Feature Fusion Strategy in Multi-modal Entity Alignment**  
 <span class="me">Chenxiao Li</span>, Jingwei Cheng<sup>\*</sup>, Qiang Tong, and Fu Zhang  
 🎓 In: ***COLING 2025*** \| 📄 [Paper](https://aclanthology.org/2025.coling-main.522.pdf)
-
-</div>
-<div class="info-box pub-box" markdown="1">
-
-## Video Understanding
-
-**LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking**  
-Liang Peng<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>,Libo Zhang, Xingping Dong<sup>\*</sup>, and Heng Fan<sup>\*</sup>  
-🎓 In: ***arXiv*** \| 📄 [Paper](https://arxiv.org/pdf/2609.33306v1)
-
-</div>
-<div class="info-box pub-box" markdown="1">
-
-## Medical Imaging AI
-
-**PCRP: Progressive Coarse-to-Fine Refinement for Pathology Grounding**  
-Liang Peng<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>,Shaohua Dong, Bohan Tan, Zhipeng Zhang, and Xingping Dong<sup>\*</sup>  
-🎓 In: ***MICCAI 2026*** \| 📄 [Paper](https://papers.miccai.org/miccai-2026/paper/4084_paper.pdf)
 
 </div>
