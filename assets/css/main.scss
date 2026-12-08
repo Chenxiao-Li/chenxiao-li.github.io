@@ -689,3 +689,9 @@ html.dark-mode .nav-robot__squirrel { color: #d9a066; }
 
 .masthead__menu-item--lg.masthead__menu-home-item { padding-right: 0; }
 .nav-robot { margin-left: .2em; }
+
+/* Right column is one stack: About, Ongoing, News, Academic Services, Selected Awards, Misc */
+.page__content > .info-box { margin-top: $box-gap; }
+.page__content > .about-box,
+.page__content > .pub-note-box { margin-top: 0; }
+.news-scroll { max-height: none; overflow: visible; }   /* News shows everything, no scroll window */

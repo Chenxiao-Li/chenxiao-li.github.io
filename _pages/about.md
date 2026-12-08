@@ -49,8 +49,6 @@ My research focuses on multimodal understanding and reasoning in complex visual 
 </div>
 </div>
 
-<div class="info-grid" markdown="1">
-<div class="info-col" markdown="1">
 <div class="info-box" markdown="1">
 
 # 🤓 Academic Services
@@ -59,22 +57,7 @@ My research focuses on multimodal understanding and reasoning in complex visual 
 **Reviewer for:** NAACL 2027, ICLR 2027, IAB @ NeurIPS 2026 Workshop, EMNLP 2026
 
 </div>
-<div class="info-box misc-box" markdown="1">
 
-# 🎨 Misc
-{: #misc }
-
-<div class="hobby-grid">
-  <div class="hobby"><span class="hobby-ico">🏃</span><span>Running</span></div>
-  <div class="hobby"><span class="hobby-ico">🏸</span><span>Badminton</span></div>
-  <div class="hobby"><span class="hobby-ico">🏞️</span><span>Exploring</span></div>
-  <div class="hobby"><span class="hobby-ico">🍳</span><span>Cooking</span></div>
-</div>
-
-</div>
-
-</div>
-<div class="info-col" markdown="1">
 <div class="info-box" markdown="1">
 
 # 🏅 Selected Awards
@@ -89,5 +72,17 @@ My research focuses on multimodal understanding and reasoning in complex visual 
 - Future Technology-Taihu Scholarship, NEU & Wuxi Science and Technology Bureau, 2023
 
 </div>
+
+<div class="info-box misc-box" markdown="1">
+
+# 🎨 Misc
+{: #misc }
+
+<div class="hobby-grid">
+  <div class="hobby"><span class="hobby-ico">🏃</span><span>Running</span></div>
+  <div class="hobby"><span class="hobby-ico">🏸</span><span>Badminton</span></div>
+  <div class="hobby"><span class="hobby-ico">🏞️</span><span>Exploring</span></div>
+  <div class="hobby"><span class="hobby-ico">🍳</span><span>Cooking</span></div>
 </div>
+
 </div>
