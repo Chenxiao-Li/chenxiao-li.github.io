@@ -68,7 +68,6 @@ include:
   - files
 exclude:
   - docs
-  - cv_src
   - google_scholar_crawler
   - "*.sublime-project"
   - "*.sublime-workspace"
