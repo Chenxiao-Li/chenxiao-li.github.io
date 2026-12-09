@@ -19,7 +19,7 @@ Liang Peng<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>,Libo
 </div>
 <div class="info-box pub-box" markdown="1">
 
-## Medical Imaging AI
+## Medical AI
 
 **PCRP: Progressive Coarse-to-Fine Refinement for Pathology Grounding**  
 Liang Peng<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>,Shaohua Dong, Bohan Tan, Zhipeng Zhang, and Xingping Dong<sup>\*</sup>  
