@@ -1,0 +1,121 @@
+<!doctype html>
+<!-- CV of Chenxiao Li: source of /CV.pdf on the homepage.
+     Build (from this folder):
+       google-chrome --headless=new --no-sandbox --no-pdf-header-footer \
+         --print-to-pdf=../CV.pdf "file://$PWD/CV.html"                      -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chenxiao Li - CV</title>
+<style>
+  @page { size: Letter; margin: 0.7in 0.75in 0.6in; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0;
+    font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", Times, serif;
+    font-size: 10.5pt;
+    line-height: 1.22;
+    color: #000;
+  }
+  header { text-align: center; margin-bottom: 6pt; }
+  header .name { font-size: 16pt; font-weight: bold; margin-bottom: 1pt; }
+  a { color: #0033cc; }
+
+  h2 {
+    margin: 9pt 0 3pt;
+    padding-bottom: 1pt;
+    border-bottom: 0.9pt solid #000;
+    font-size: 11.5pt;
+    font-weight: normal;
+    font-variant: small-caps;
+    letter-spacing: .2pt;
+  }
+  h2 .note { font-variant: normal; font-size: 10pt; letter-spacing: 0; }
+
+  .row { display: flex; justify-content: space-between; gap: 12pt; }
+  .row .when { white-space: nowrap; }
+  .gap { height: 3pt; }
+
+  ul.dash { list-style: none; margin: 0; padding: 0; }
+  ul.dash > li { position: relative; padding-left: 0.32in; }
+  ul.dash > li::before { content: "-"; position: absolute; left: 0.06in; }
+
+  p { margin: 0; text-align: justify; }
+
+  ol.pubs { list-style: none; margin: 0; padding: 0; counter-reset: pub; }
+  ol.pubs > li { position: relative; padding-left: 0.32in; margin-bottom: 1.5pt; text-align: justify; }
+  ol.pubs > li::before { counter-increment: pub; content: "[" counter(pub) "]"; position: absolute; left: 0; }
+  ol.pubs > li.group { padding-left: 0; margin: 3pt 0 1pt; font-style: italic; }
+  ol.pubs > li.group::before { content: none; }
+  .venue { font-weight: bold; font-style: italic; }
+  sup { font-size: 70%; line-height: 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="name">Chenxiao Li</div>
+  <div>ChenxiaoLi@my.unt.edu</div>
+  <div><a href="https://chenxiao-li.github.io/">https://chenxiao-li.github.io/</a></div>
+</header>
+
+<h2>Education</h2>
+<div class="row"><span><b>Ph.D. in Computer Science &amp; Engineering</b>, University of North Texas (UNT), USA</span><span class="when">Jun. 2026 - Present</span></div>
+<div><b>Advisor:</b> Prof. Heng Fan</div>
+<div class="gap"></div>
+<div class="row"><span><b>M.Sc. in Software Engineering,</b> Northeastern University (NEU), CN</span><span class="when">Sep. 2022 - Jun. 2025</span></div>
+<div class="row"><span><b>B.Sc. in Software Engineering,</b> University of Science and Technology Liaoning (USTL), CN</span><span class="when">Sep. 2018 - Jun. 2022</span></div>
+
+<h2>Research Interests</h2>
+<p><b>My research focuses on multimodal understanding and reasoning in complex visual scenarios.</b>
+I aim to advance <b>Large Vision–Language Models (LVLMs)</b> for <b>Embodied AI</b> and <b>Medical AI</b>,
+enabling more intelligent, reliable, and natural human–AI interactions.</p>
+
+<h2>Selected Publications <span class="note">(<sup>†</sup>Equal contribution, <sup>*</sup>Corresponding author)</span></h2>
+<ol class="pubs">
+  <li class="group">Video Understanding</li>
+  <li>L. Peng<sup>†</sup>, <b>C. Li</b><sup>†</sup>, L. Zhang, X. Dong<sup>*</sup>, and H. Fan<sup>*</sup>,
+      “LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking”, <span class="venue">arXiv 2026</span>.</li>
+  <li class="group">Medical AI</li>
+  <li>L. Peng<sup>†</sup>, <b>C. Li</b><sup>†</sup>, S. Dong, B. Tan, Z. Zhang, and X. Dong<sup>*</sup>,
+      “PCRP: Progressive Coarse-to-Fine Refinement for Pathology Grounding”, <span class="venue">MICCAI 2026</span>.</li>
+  <li class="group">Multimodal Retrieval &amp; Ranking</li>
+  <li><b>C. Li</b>, Y. Feng, D. Liu, D. Nie, Y. Huang, and H. Fan<sup>*</sup>,
+      “Knowing When to Trust Images: Reliability-Aware Multi-modal Entity Alignment”, <span class="venue">arXiv 2026</span>.</li>
+  <li>C. Lu<sup>†</sup>, <b>C. Li</b><sup>†</sup>, J. Cheng<sup>*</sup>, Y. Ji, G. Chen, and F. Zhang,
+      “Breaking the Noise Barrier: LLM-Guided Semantic Filtering and Enhancement for Multi-modal Entity Alignment”,
+      <span class="venue">EMNLP 2025 Main</span>.</li>
+  <li><b>C. Li</b>, J. Cheng<sup>*</sup>, Q. Tong, F. Zhang, and C. Wang,
+      “Probing Relative Interaction and Dynamic Calibration in Multi-modal Entity Alignment”, <span class="venue">ACL 2025 Main</span>.</li>
+  <li><b>C. Li</b>, J. Cheng<sup>*</sup>, Q. Tong, and F. Zhang,
+      “Exploring the Impacts of Feature Fusion Strategy in Multi-modal Entity Alignment”, <span class="venue">COLING 2025</span>.</li>
+</ol>
+
+<h2>Research Experience</h2>
+<ul class="dash">
+  <li class="row"><span><b>Research Engineer</b>, CCTEG Shenyang Design &amp; Research Institute Co., Ltd.</span><span class="when">Aug. 2025 - Nov. 2025</span></li>
+  <li class="row"><span><b>Research Intern</b>, Shenyang Zhongteng Zhongchuang Technology Co., Ltd.</span><span class="when">Jun. 2022 - Dec. 2023</span></li>
+</ul>
+
+<h2>Academic Service</h2>
+<div><b>Reviewer for:</b> NAACL 2027, ICLR 2027, IAB @ NeurIPS 2026 Workshop, EMNLP 2026</div>
+
+<h2>Leadership &amp; Service</h2>
+<ul class="dash">
+  <li class="row"><span><b>Class Leader of the Graduate Research Class</b>, NEU</span><span class="when">Sep. 2022 - Jun. 2025</span></li>
+  <li class="row"><span><b>Chairperson of the Graduate Student Union</b> of the Software College, NEU</span><span class="when">Sep. 2023 - Oct. 2024</span></li>
+</ul>
+
+<h2>Selected Awards &amp; Honors</h2>
+<ul class="dash">
+  <li class="row"><span>Outstanding Graduate of Liaoning Province, Department of Education of Liaoning Province</span><span class="when">2022, 2025</span></li>
+  <li class="row"><span>First-Class Academic Scholarship (<b>Ranked 1st</b>), NEU</span><span class="when">2022, 2023, 2024</span></li>
+  <li class="row"><span><b>National Scholarship (Graduate)</b>, Ministry of Education</span><span class="when">2024</span></li>
+  <li class="row"><span>Class Leader of the Outstanding Graduate Class, NEU</span><span class="when">2023, 2024</span></li>
+  <li class="row"><span>Outstanding Graduate Student, NEU</span><span class="when">2023, 2024</span></li>
+  <li class="row"><span>Huawei Scholarship, Huawei Technologies Co., Ltd</span><span class="when">2023</span></li>
+  <li class="row"><span>Future Technology-Taihu Scholarship, NEU &amp; Wuxi Science and Technology Bureau</span><span class="when">2023</span></li>
+</ul>
+
+</body>
+</html>
