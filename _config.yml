@@ -26,7 +26,7 @@ author:
   bio              : "Email: [at] my [dot] unt [dot] edu"
   role             : "PhD Student in Multimodal Understanding"
   location         : "Denton, TX, USA"
-  cv               : "/CV.pdf"
+  cv               :  # "/CV.pdf" (link removed from the sidebar)
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=C6zKhQwAAAAJ&hl=en"
