@@ -49,20 +49,11 @@ Prior to this, I was a member of [IDKE](http://faculty.neu.edu.cn/zhangfu/zh_CN/
 </div>
 </div>
 
-<div class="info-box" markdown="1">
-
-# 🤓 Academic Services
-{: #academic-services }
-
-**Reviewer for:** NAACL 2027, ICLR 2027, IAB @ NeurIPS 2026 Workshop, EMNLP 2026
-
-</div>
-
 <div class="duo" markdown="1">
 <div class="info-box" markdown="1">
 
-# 💼 Research Experience
-{: #research-experience }
+# 💼 Experience
+{: #experience }
 
 <div class="exp-item">
   <span class="exp-logo"><img src="/images/ccteg.png" alt="CCTEG"></span>
@@ -98,6 +89,15 @@ Prior to this, I was a member of [IDKE](http://faculty.neu.edu.cn/zhangfu/zh_CN/
 </div>
 
 </div>
+</div>
+
+<div class="info-box" markdown="1">
+
+# 🤓 Academic Services
+{: #academic-services }
+
+**Reviewer for:** NAACL 2027, ICLR 2027, IAB @ NeurIPS 2026 Workshop, EMNLP 2026
+
 </div>
 
 <div class="info-box" markdown="1">
