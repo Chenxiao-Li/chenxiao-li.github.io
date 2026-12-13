@@ -73,7 +73,7 @@ Prior to this, I was a member of [IDKE](http://faculty.neu.edu.cn/zhangfu/zh_CN/
 {: #education }
 
 <div class="exp-item">
-  <span class="exp-logo"><img src="/images/unt-eagle.png" alt="UNT"></span>
+  <span class="exp-logo"><img src="/images/unt-green.png" alt="UNT"></span>
   <span class="exp-main"><b>University of North Texas</b><span>Ph.D. in Computer Science</span></span>
   <span class="exp-side"><i>Dallas, USA</i><i>Jun. 2026 - Present</i></span>
 </div>
