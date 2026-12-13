@@ -106,8 +106,8 @@ Prior to this, I was a member of [IDKE](http://faculty.neu.edu.cn/zhangfu/zh_CN/
 {: #selected-awards }
 
 - Outstanding Graduate of Liaoning Province, Department of Education of Liaoning Province, 2022, 2025
-- First-Class Academic Scholarship (Ranked 1st), NEU, 2022, 2023, 2024
-- National Scholarship (Graduate), Ministry of Education, 2024
+- First-Class Academic Scholarship (**Ranked 1st**), NEU, 2022, 2023, 2024
+- **National Scholarship** (Graduate), Ministry of Education, 2024
 - Class Leader of the Outstanding Graduate Class, NEU, 2023, 2024
 - Outstanding Graduate Student, NEU, 2023, 2024
 - Huawei Scholarship, Huawei Technologies Co., Ltd, 2023
