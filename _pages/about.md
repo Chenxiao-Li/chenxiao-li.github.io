@@ -66,12 +66,12 @@ Prior to this, I was a member of [IDKE](http://faculty.neu.edu.cn/zhangfu/zh_CN/
 
 <div class="exp-item">
   <span class="exp-logo"><img src="/images/ccteg.png" alt="CCTEG"></span>
-  <span class="exp-main"><b>CCTEG Shenyang Design &amp; Research Institute</b><span>Research Engineer</span></span>
+  <span class="exp-main"><b>CCTEG Shenyang Design &amp; Research Institute Co., Ltd.</b><span>Research Engineer</span></span>
   <span class="exp-side"><i>Shenyang, China</i><i>Aug. 2025 - Nov. 2025</i></span>
 </div>
 <div class="exp-item">
-  <span class="exp-logo"><i class="fas fa-leaf" aria-hidden="true"></i></span>
-  <span class="exp-main"><b>Shenyang Zhongteng Zhongchuang Technology</b><span>Research Intern</span></span>
+  <span class="exp-logo"><i class="fas fa-building" aria-hidden="true"></i></span>
+  <span class="exp-main"><b>Shenyang Zhongteng Zhongchuang Technology Co., Ltd.</b><span>Research Intern</span></span>
   <span class="exp-side"><i>Shenyang, China</i><i>Jun. 2022 - Dec. 2023</i></span>
 </div>
 
