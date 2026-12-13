@@ -58,22 +58,46 @@ Prior to this, I was a member of [IDKE](http://faculty.neu.edu.cn/zhangfu/zh_CN/
 
 </div>
 
+<div class="duo" markdown="1">
 <div class="info-box" markdown="1">
 
 # 💼 Research Experience
 {: #research-experience }
 
 <div class="exp-item">
-  <span class="exp-logo"><img src="/images/ccteg.png" alt="CCTEG logo"></span>
-  <span class="exp-text"><b>Research Engineer</b>, CCTEG Shenyang Design &amp; Research Institute Co., Ltd.</span>
-  <span class="exp-date">Aug. 2025 - Nov. 2025</span>
+  <span class="exp-logo"><img src="/images/ccteg.png" alt="CCTEG"></span>
+  <span class="exp-main"><b>CCTEG Shenyang Design &amp; Research Institute</b><span>Research Engineer</span></span>
+  <span class="exp-side"><i>Shenyang, China</i><i>Aug. 2025 - Nov. 2025</i></span>
 </div>
 <div class="exp-item">
-  <span class="exp-logo"><i class="fas fa-building" aria-hidden="true"></i></span>
-  <span class="exp-text"><b>Research Intern</b>, Shenyang Zhongteng Zhongchuang Technology Co., Ltd.</span>
-  <span class="exp-date">Jun. 2022 - Dec. 2023</span>
+  <span class="exp-logo"><i class="fas fa-leaf" aria-hidden="true"></i></span>
+  <span class="exp-main"><b>Shenyang Zhongteng Zhongchuang Technology</b><span>Research Intern</span></span>
+  <span class="exp-side"><i>Shenyang, China</i><i>Jun. 2022 - Dec. 2023</i></span>
 </div>
 
+</div>
+<div class="info-box" markdown="1">
+
+# 🎓 Education
+{: #education }
+
+<div class="exp-item">
+  <span class="exp-logo"><img src="/images/unt.png" alt="UNT"></span>
+  <span class="exp-main"><b>University of North Texas</b><span>Ph.D. in Computer Science &amp; Engineering</span></span>
+  <span class="exp-side"><i>Denton, TX</i><i>Jun. 2026 - Present</i></span>
+</div>
+<div class="exp-item">
+  <span class="exp-logo"><img src="/images/neu.png" alt="NEU"></span>
+  <span class="exp-main"><b>Northeastern University</b><span>M.Sc. in Software Engineering</span></span>
+  <span class="exp-side"><i>Shenyang, China</i><i>Sep. 2022 - Jun. 2025</i></span>
+</div>
+<div class="exp-item">
+  <span class="exp-logo"><img src="/images/ustl.png" alt="USTL"></span>
+  <span class="exp-main"><b>University of Science and Technology Liaoning</b><span>B.Sc. in Software Engineering</span></span>
+  <span class="exp-side"><i>Anshan, China</i><i>Sep. 2018 - Jun. 2022</i></span>
+</div>
+
+</div>
 </div>
 
 <div class="info-box" markdown="1">

@@ -723,29 +723,50 @@ html.dark-mode .ongoing-box .contact-line { color: inherit; }
 html.dark-mode .hl,
 html.dark-mode .me { background: none; color: $dm-link; }
 
-/* Research Experience rows: logo | role, company | dates */
+/* Research Experience | Education: side by side on wide screens, stacked below */
+.duo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $box-gap;
+    margin-top: $box-gap;
+
+    @media (min-width: 1360px) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+/* row: logo tile | organisation over role | location over dates */
 .exp-item {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: .7em;
-    padding: .25em 0;
+    padding: .45em 0;
+    font-size: .9em;
+    line-height: 1.4;
 }
 .exp-logo {
-    flex: 0 0 30px;
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: $link-color;
-    font-size: 1.3em;
+    overflow: hidden;
+    border: 1px solid #e4dccd;
+    border-radius: 8px;
+    background: #fff;
+    color: #2e8b57;
+    font-size: 20px;
 
-    img { width: 30px; height: auto; display: block; }
+    img { width: 100%; height: 100%; display: block; }
 }
-.exp-text { flex: 1 1 auto; min-width: 0; }
-.exp-date { flex: 0 0 auto; font-size: .9em; white-space: nowrap; color: mix(#fff, $gray, 10%); }
-html.dark-mode .exp-logo { color: $dm-link; }
-html.dark-mode .exp-date { color: $dm-muted; }
-@media (max-width: 600px) {
-    .exp-item { flex-wrap: wrap; }
-    .exp-text { flex-basis: calc(100% - 60px); }
-    .exp-date { margin-left: calc(30px + .78em); }
+.exp-main { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; }
+.exp-side {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    white-space: nowrap;
+    font-size: .92em;
+    line-height: 1.52;
+    color: $gray;
 }
+html.dark-mode .exp-logo { border-color: $dm-border; }
+html.dark-mode .exp-side { color: $dm-muted; }
