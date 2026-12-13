@@ -60,6 +60,24 @@ Prior to this, I was a member of [IDKE](http://faculty.neu.edu.cn/zhangfu/zh_CN/
 
 <div class="info-box" markdown="1">
 
+# 💼 Research Experience
+{: #research-experience }
+
+<div class="exp-item">
+  <span class="exp-logo"><img src="/images/ccteg.png" alt="CCTEG logo"></span>
+  <span class="exp-text"><b>Research Engineer</b>, CCTEG Shenyang Design &amp; Research Institute Co., Ltd.</span>
+  <span class="exp-date">Aug. 2025 - Nov. 2025</span>
+</div>
+<div class="exp-item">
+  <span class="exp-logo"><i class="fas fa-building" aria-hidden="true"></i></span>
+  <span class="exp-text"><b>Research Intern</b>, Shenyang Zhongteng Zhongchuang Technology Co., Ltd.</span>
+  <span class="exp-date">Jun. 2022 - Dec. 2023</span>
+</div>
+
+</div>
+
+<div class="info-box" markdown="1">
+
 # 🏅 Selected Awards
 {: #selected-awards }
 
