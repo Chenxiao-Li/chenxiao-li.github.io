@@ -93,15 +93,6 @@ Prior to this, I was a member of [IDKE](http://faculty.neu.edu.cn/zhangfu/zh_CN/
 
 <div class="info-box" markdown="1">
 
-# 🤓 Academic Services
-{: #academic-services }
-
-**Reviewer for:** NAACL 2027, ICLR 2027, IAB @ NeurIPS 2026 Workshop, EMNLP 2026
-
-</div>
-
-<div class="info-box" markdown="1">
-
 # 🏅 Selected Awards
 {: #selected-awards }
 
@@ -112,6 +103,15 @@ Prior to this, I was a member of [IDKE](http://faculty.neu.edu.cn/zhangfu/zh_CN/
 - Outstanding Graduate Student, NEU, 2023, 2024
 - Huawei Scholarship, Huawei Technologies Co., Ltd, 2023
 - Future Technology-Taihu Scholarship, NEU & Wuxi Science and Technology Bureau, 2023
+
+</div>
+
+<div class="info-box" markdown="1">
+
+# 🤓 Academic Services
+{: #academic-services }
+
+**Reviewer for:** NAACL 2027, ICLR 2027, IAB @ NeurIPS 2026 Workshop, EMNLP 2026
 
 </div>
 
