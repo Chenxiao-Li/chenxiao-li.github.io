@@ -19,6 +19,11 @@ In: ***arXiv*** \| [Paper](https://arxiv.org/pdf/2609.33306v1)
 </div>
 <div class="info-box pub-box" markdown="1">
 
+## Embodied AI
+
+</div>
+<div class="info-box pub-box" markdown="1">
+
 ## Medical AI
 
 **PCRP: Progressive Coarse-to-Fine Refinement for Pathology Grounding**  
