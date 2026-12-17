@@ -46,6 +46,7 @@ My recent work is listed on the [publications](/publications/){: target="_self"}
 
 <div class="news-scroll" markdown="1">
 
+- *Dec. 2026*: &nbsp;🎉🎉 One paper is accepted at ICLR 2027!
 - *Jun. 2026*: &nbsp;🎉🎉 One paper is accepted at MICCAI 2026!
 - *Jun. 2026*: &nbsp;🚀🚀 Starting my PhD Journey.	
 - *Sep. 2025*: &nbsp;⚙️⚙️ My academic homepage has been launched.
