@@ -770,3 +770,13 @@ html.dark-mode .me { background: none; color: $dm-link; }
 }
 html.dark-mode .exp-logo { border-color: $dm-border; }
 html.dark-mode .exp-side { color: $dm-muted; }
+
+/* "(One paper under review)" next to a Publications section title */
+.pub-status {
+    margin-left: .35em;
+    font-size: .78em;
+    font-weight: normal;
+    font-style: italic;
+    color: $gray;
+}
+html.dark-mode .pub-status { color: $dm-muted; }

@@ -19,7 +19,8 @@ In: ***arXiv*** \| [Paper](https://arxiv.org/pdf/2609.33306v1)
 </div>
 <div class="info-box pub-box" markdown="1">
 
-## Embodied AI
+## Embodied AI <span class="pub-status">(One paper under review)</span>
+{: #embodied-ai }
 
 </div>
 <div class="info-box pub-box" markdown="1">
@@ -33,7 +34,8 @@ In: ***MICCAI 2026*** \| [Paper](https://papers.miccai.org/miccai-2026/paper/408
 </div>
 <div class="info-box pub-box" markdown="1">
 
-## Multimodal Retrieval & Ranking
+## Multimodal Retrieval & Ranking <span class="pub-status">(One paper under review)</span>
+{: #multimodal-retrieval--ranking }
 
 **Knowing When to Trust Images: Reliability-Aware Multi-modal Entity Alignment**  
 <span class="me">Chenxiao Li</span>, Yunhe Feng, Dongfang Liu, Dong Nie, Yan Huang, and Heng Fan<sup>\*</sup>  
