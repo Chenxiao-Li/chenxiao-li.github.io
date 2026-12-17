@@ -19,7 +19,7 @@ In: ***arXiv*** \| [Paper](https://arxiv.org/pdf/2609.33306v1)
 </div>
 <div class="info-box pub-box" markdown="1">
 
-## Embodied AI <span class="pub-status">(One paper in progress)</span>
+## Embodied AI <span class="pub-status">(One additional paper in progress)</span>
 {: #embodied-ai }
 
 </div>
@@ -34,7 +34,7 @@ In: ***MICCAI 2026*** \| [Paper](https://papers.miccai.org/miccai-2026/paper/408
 </div>
 <div class="info-box pub-box" markdown="1">
 
-## Multimodal Retrieval & Ranking <span class="pub-status">(One paper under review)</span>
+## Multimodal Retrieval & Ranking <span class="pub-status">(One additional paper under review)</span>
 {: #multimodal-retrieval--ranking }
 
 **Knowing When to Trust Images: Reliability-Aware Multi-modal Entity Alignment**  
