@@ -19,7 +19,7 @@ In: ***arXiv*** \| [Paper](https://arxiv.org/pdf/2609.33306v1)
 </div>
 <div class="info-box pub-box" markdown="1">
 
-## Embodied AI <span class="pub-status">(One paper under review)</span>
+## Embodied AI <span class="pub-status">(One paper in progress)</span>
 {: #embodied-ai }
 
 </div>
