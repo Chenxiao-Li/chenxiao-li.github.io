@@ -14,7 +14,7 @@ author_profile: false
 
 **LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking**  
 Liang Peng<sup>†</sup>, <span class="me">Chenxiao Li</span><sup>†</sup>,Libo Zhang, Xingping Dong<sup>\*</sup>, and Heng Fan<sup>\*</sup>  
-In: ***arXiv*** \| [Paper](https://arxiv.org/pdf/2609.33306v1)
+In: ***ICLR 2027*** \| [Paper](https://arxiv.org/pdf/2609.33306v1)
 
 </div>
 <div class="info-box pub-box" markdown="1">
